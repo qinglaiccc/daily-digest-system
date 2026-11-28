@@ -1,0 +1,281 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-28T23:58:29.747555+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 210,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-11-29",
+    "digest": "Anthropic否认Claude被训练破坏工作；开源鸿蒙发布具身智能系统RoboOH 2.0；谷歌推出新一代TPU。",
+    "keywords": [
+      "Anthropic",
+      "Claude",
+      "RoboOH",
+      "开源鸿蒙",
+      "TPU"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "Anthropic否认Claude被训练破坏工作",
+            "summary": "[[Anthropic]]回应指控，否认其聊天机器人[[Claude]]被训练用于破坏特定类型的工作。",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+            "title_original": "Anthropic denies that Claude is ‘trained to sabotage work’",
+            "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+            "is_foreign": true
+          },
+          {
+            "title": "Inkling-2-Mini-GGUF登HuggingFace热门榜",
+            "summary": "[[unsloth]]的[[Inkling-2-Mini-GGUF]]登上[[HuggingFace]]热门模型榜，获赞1689，下载量362万。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+            "title_original": "unsloth/Inkling-2-Mini-GGUF 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 794）类型 image-text-to-text。likes 1689，下载 3621301。标签：gguf、conversational、image-text-to-text、moe、unsloth、base_model:thinkingmachines/Inkling-2-Mini。",
+            "is_foreign": true
+          },
+          {
+            "title": "任务框架是否改变Claude Code工作方式",
+            "summary": "一项初步研究探讨任务框架是否改变[[Claude Code]]的工作方式，在[[Hacker News]]获876分、326条评论。",
+            "source": "Hacker News 高分",
+            "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+            "title_original": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+            "excerpt": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html \n Comments URL: https://news.ycombinator.com/item?id=50676390 \n Points: 876 \n # Comments: 326",
+            "is_foreign": true
+          },
+          {
+            "title": "datasette-charts发布0.4a0版本",
+            "summary": "[[datasette-charts]]发布0.4a0，新增插件钩子支持自定义图表类型，并用[[Claude Opus 5.5]]构建实验插件测试。",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+            "title_original": "datasette-charts 0.4a0",
+            "excerpt": "Release: datasette-charts 0.4a0 \n The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the…",
+            "is_foreign": true
+          },
+          {
+            "title": "iOS 27五项功能仅限新iPhone",
+            "summary": "[[iOS 27]]的五项功能仅限较新iPhone使用，涉及[[Siri]] AI与相机工具。",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
+            "title_original": "5 noteworthy iOS 27 features you can't get on older iPhones",
+            "excerpt": "From Siri AI to camera tools, some features are restricted to newer models.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "开源鸿蒙具身智能系统RoboOH 2.0发布",
+            "summary": "[[开源鸿蒙]]社区发布具身智能操作系统[[RoboOH]] 2.0，覆盖双足、四足、轮式及旋翼机器人形态。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/033/980.htm",
+            "title_original": "首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布",
+            "excerpt": "IT之家 11 月 28 日消息，2026 开源鸿蒙技术大会在南京举行。大会期间， 开源鸿蒙具身智能操作系统 RoboOH 2.0 Release 版本正式发布 。 该系统通过 RoboMaestro 系统级运行底座与 RoboFrame 本体抽象层两大核心组件，构建兼容多种技术路线、支持不同机器人本体的开放系统架构，为国产具身智能产业提供了一套自主可控、生态开放的系统级底座。 RoboOH 2.0 支持多模型推理、数据采集及机器人运动控制等能力， 覆盖双足、四足、轮式及旋翼等不同形态 。 IT之家了解到，大会还发布了开源鸿蒙设备平台 1.0 Release 及开源鸿蒙统一互联 3.0 Release。 前者支持 AI 辅助应用开…",
+            "is_foreign": false
+          },
+          {
+            "title": "卡帕西用Claude制作美国版文明游戏",
+            "summary": "[[卡帕西]]用[[Claude]]制作出“美国版《文明》”即时交互工具，网友将其发展为全球接力赛。",
+            "source": "量子位",
+            "url": "https://www.qbitai.com/2026/11/513428.html",
+            "title_original": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+            "excerpt": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+            "is_foreign": false
+          },
+          {
+            "title": "数智周报：黄仁勋回归英伟达任CEO",
+            "summary": "[[黄仁勋]]回归[[英伟达]]恢复CEO职务；[[Anthropic]] CEO以IPO发行价售337.8万股套现约2.8亿美元。",
+            "source": "钛媒体",
+            "url": "https://www.tmtpost.com/8221485.html",
+            "title_original": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
+            "excerpt": "（11月23日~11月28日）黄仁勋将于12月3日出席美国国会参议院听证会；马斯克称SpaceX AI已落后对手，出租算力比自研更划算；月之暗面宣布Kimi科研支持计划开放申请",
+            "is_foreign": false
+          },
+          {
+            "title": "谷歌发布新一代TPU",
+            "summary": "[[谷歌]]发布新一代[[TPU]]，有开发者认为真正重要的并非芯片本身。",
+            "source": "InfoQ 中文",
+            "url": "https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P?utm_source=rss&utm_medium=article",
+            "title_original": "谷歌发布新一代 TPU，开发者：真正重要的不是芯片",
+            "excerpt": "点击查看原文>",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": []
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "nexu-io/opengame",
+            "url": "https://github.com/nexu-io/opengame",
+            "intro": "把 Claude Code、DeepSeek 等写代码的 AI 变成游戏工作室，一句话做出可玩的 3D 游戏。",
+            "features": [
+              "一句话生成可玩的 3D 游戏",
+              "个现成游戏模板可换皮改造",
+              "自动检查逻辑并生成宣传素材",
+              "可导出成微信、抖音小游戏"
+            ],
+            "guide": "需要本地已装好 Claude Code、Codex 或 DeepSeek 这类 AI 编程助手，再按 README 的 Setup & MCP 章节接入，之后在对话里描述游戏即可。",
+            "steps": [
+              "先准备好 Claude Code 或 DeepSeek 等 AI 编程助手",
+              "按 README 的 Setup & MCP 章节完成接入配置",
+              "在 AI 对话里描述想做的游戏并生成"
+            ],
+            "install": "",
+            "summary": "把 Claude Code、DeepSeek 等写代码的 AI 变成游戏工作室，一句话做出可玩的 3D 游戏。",
+            "source": "GitHub",
+            "stars": "2959",
+            "language": "TypeScript",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to…",
+            "is_foreign": true
+          },
+          {
+            "title": "wangzan101/Mika",
+            "url": "https://github.com/wangzan101/Mika",
+            "intro": "装在安卓手机上的 AI 助手，你说一句话，它在后台替你操作各种 App 和网页。",
+            "features": [
+              "一句话让它翻聊天记录并总结",
+              "自动比价加购物车，付款前停下",
+              "在后台隐藏屏幕操作，不耽误用手机",
+              "能操作手机上任意 App 和网站"
+            ],
+            "guide": "这是安卓应用，从官网 mikaphone.com 或项目发布页获取安装包，装到手机上并授予无障碍权限后即可使用。",
+            "steps": [
+              "从官网 mikaphone.com 获取安卓安装包",
+              "在手机上安装并授予无障碍权限",
+              "打开应用，用一句话说出你的需求"
+            ],
+            "install": "",
+            "summary": "装在安卓手机上的 AI 助手，你说一句话，它在后台替你操作各种 App 和网页。",
+            "source": "GitHub",
+            "stars": "10197",
+            "language": "Kotlin",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+            "is_foreign": true
+          },
+          {
+            "title": "plotly/dash",
+            "url": "https://github.com/plotly/dash",
+            "intro": "用 Python 写数据看板和交互网页，不用学 JavaScript，适合做数据分析展示。",
+            "features": [
+              "下拉框、滑块直接连到 Python 代码",
+              "内置约 50 种图表，含地图",
+              "几十行代码就能做出交互页面",
+              "外观可自由定制成报告样式"
+            ],
+            "guide": "需要先装 Python，再用 pip 安装 Dash，然后写一个 Python 脚本运行，浏览器打开本地地址即可看到页面。",
+            "steps": [
+              "先安装 Python 环境",
+              "用 pip 安装 Dash 库",
+              "编写并运行 Python 脚本",
+              "浏览器打开本地地址查看页面"
+            ],
+            "install": "",
+            "summary": "用 Python 写数据看板和交互网页，不用学 JavaScript，适合做数据分析展示。",
+            "source": "GitHub",
+            "stars": "24512",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "Data Apps & Dashboards for Python. No JavaScript Required.",
+            "is_foreign": true
+          },
+          {
+            "title": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "intro": "让 AI 助手帮你拆解别人的软件和网页，搞清某个功能是怎么做出来的。",
+            "features": [
+              "分析 App、网页和程序文件",
+              "解释功能原理并给出证据",
+              "照着分析结果给你做一版",
+              "分析在本机完成，不上传"
+            ],
+            "guide": "需要 Node 环境，README 给出的入口是 npx 命令，运行后按提示完成初始化配置，再让你的 AI 助手调用它。",
+            "steps": [
+              "先安装 Node.js 环境",
+              "运行 npx rea-agents setup 完成初始化",
+              "让 AI 助手调用 REA 分析目标软件"
+            ],
+            "install": "npx rea-agents setup",
+            "summary": "让 AI 助手帮你拆解别人的软件和网页，搞清某个功能是怎么做出来的。",
+            "source": "GitHub",
+            "stars": "482239",
+            "language": "TypeScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+            "is_foreign": true
+          },
+          {
+            "title": "openclaw/openclaw",
+            "url": "https://github.com/openclaw/openclaw",
+            "intro": "开源的私人 AI 助手，跑在你自己的电脑上，在微信、Slack 等聊天软件里直接使唤它。",
+            "features": [
+              "在 Discord、Slack 等 20 多个聊天里对话",
+              "数据、记忆和账号都留在自己设备",
+              "可换用 Claude、本地模型等不同大脑",
+              "有 macOS、iOS、安卓、Windows 客户端"
+            ],
+            "guide": "需要在自己的电脑上运行一个网关程序，再在聊天软件或官方客户端里连上它；模型和账号由你自己配置。",
+            "steps": [
+              "在自己的电脑上部署 OpenClaw 网关",
+              "配置要用的模型和聊天平台账号",
+              "在聊天软件或客户端里连上并开始对话"
+            ],
+            "install": "",
+            "summary": "开源的私人 AI 助手，跑在你自己的电脑上，在微信、Slack 等聊天软件里直接使唤它。",
+            "source": "GitHub",
+            "stars": "395402",
+            "language": "TypeScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "is_foreign": true
+          }
+        ],
+        "lead": "让 AI 替你动手：做游戏、操作手机、搭数据看板、拆解软件、当私人助理。"
+      }
+    ]
+  }
+}
