@@ -1,5 +1,5 @@
 {
-  "classic_offset": 2,
+  "classic_offset": 4,
   "classic_cycle": 0,
   "classic_pool": [
     "morluto/rea",
@@ -138,9 +138,6 @@
   ],
   "classic_pool_built": "2026-11-28T23:58:18.877133+00:00",
   "recent_trending": [
-    "wavetermdev/waveterm",
-    "hitkeeen/blender-ai-mcp-addon",
-    "Gathin23/cleanyourtv",
     "espanso/espanso",
     "erkamyaman/rust-anything",
     "libracoder/kiri",
@@ -177,12 +174,15 @@
     "lissy93/dashy",
     "nexu-io/opengame",
     "wangzan101/Mika",
-    "plotly/dash"
+    "plotly/dash",
+    "alesha-pro/llm.asm",
+    "KKKKhazix/agent-autoloop",
+    "super-productivity/super-productivity"
   ],
-  "last_run_date": "2026-11-28",
+  "last_run_date": "2026-11-29",
   "last_classic": [
-    "morluto/rea",
-    "openclaw/openclaw"
+    "obra/superpowers",
+    "affaan-m/ECC"
   ],
-  "updated_at": "2026-11-28T23:58:19.333356+00:00"
+  "updated_at": "2026-11-29T23:55:39.566170+00:00"
 }

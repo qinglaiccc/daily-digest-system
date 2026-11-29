@@ -1,0 +1,281 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T23:55:51.770665+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 23,
+    "rss_failed": 3,
+    "raw_news": 201,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-11-30",
+    "digest": "谷歌账号因Gemini使用被封引热议，蚂蚁开源文生图模型登顶，具身智能终局或属车企。",
+    "keywords": [
+      "Gemini",
+      "蚂蚁百灵",
+      "具身智能",
+      "Claude",
+      "LTX-2-5"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "用户称因使用Gemini遭谷歌封号",
+            "summary": "有用户称因使用[[Gemini]]导致[[Google]]账号被封，该帖在Hacker News获550分、351条评论。",
+            "source": "Hacker News 高分",
+            "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+            "title_original": "Google account banned due to Gemini usage?",
+            "excerpt": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 \n Comments URL: https://news.ycombinator.com/item?id=50687973 \n Points: 550 \n # Comments: 351",
+            "is_foreign": true
+          },
+          {
+            "title": "作者用Claude发现矮行星候选体",
+            "summary": "一位作者发文称借助[[Claude]]发现一颗矮行星候选体，相关文章在Hacker News发布。",
+            "source": "Hacker News",
+            "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+            "title_original": "Claude and I Found a Dwarf Planet Candidate",
+            "excerpt": "Article URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate \n Comments URL: https://news.ycombinator.com/item?id=50693649 \n Points: 3 \n # Comments: 1",
+            "is_foreign": true
+          },
+          {
+            "title": "软件工程师量子计算免费书出版",
+            "summary": "作者获[[Unitary Foundation]]资助，出版免费或按需付费的《面向软件工程师的量子计算》一书。",
+            "source": "Lobsters",
+            "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+            "title_original": "I wrote a (free) book on Quantum Computing for Software Engineers",
+            "excerpt": "Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book \"Quantum Computing for Software Engineers\". \n I'm not a physicist; my background is software…",
+            "is_foreign": true
+          },
+          {
+            "title": "LTX-2.5登HuggingFace热门榜",
+            "summary": "[[Lightricks]]的[[LTX-2.5]]登上HuggingFace热门模型榜，获赞13971，下载3063511次。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5",
+            "title_original": "Lightricks/LTX-2.5 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 341）类型 image-to-video。likes 13971，下载 3063511。标签：diffusion-single-file、image-to-video、text-to-video、video-to-video、image-text-to-video、audio-to-video。",
+            "is_foreign": true
+          },
+          {
+            "title": "TechCrunch警示勿用AI偷录约会",
+            "summary": "TechCrunch报道一名对冲基金经理用AI秘密录制约会过程，提醒勿将AI用于此类用途。",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+            "title_original": "Whatever you do with AI, don’t use it to secretly record your dates",
+            "excerpt": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "具身智能终局玩家或非机器人公司",
+            "summary": "钛媒体称五到十年内[[具身智能]]出货量最大者大概率是握有数据飞轮与量产能力的车企。",
+            "source": "钛媒体",
+            "url": "https://www.tmtpost.com/8221832.html",
+            "title_original": "具身智能的终局玩家，可能不是机器人公司",
+            "excerpt": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+            "is_foreign": false
+          },
+          {
+            "title": "微软为AI编码智能体配命令行",
+            "summary": "[[微软]]为AI编码智能体配上权威命令行，并提示本地运行也可能改动云端。",
+            "source": "InfoQ 中文",
+            "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+            "title_original": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+            "excerpt": "点击查看原文>",
+            "is_foreign": false
+          },
+          {
+            "title": "Claude可识别匿名审稿人身份",
+            "summary": "量子位报道称[[Claude]]一句话即可找出匿名审稿人身份，审稿人匿名时代或结束。",
+            "source": "量子位",
+            "url": "https://www.qbitai.com/2026/11/513627.html",
+            "title_original": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+            "excerpt": "怕是要被Claude给搅黄了",
+            "is_foreign": false
+          },
+          {
+            "title": "蚂蚁百灵开源Ming-Image新模型",
+            "summary": "[[蚂蚁百灵]]开源Ming-Image-0.2-Design（6B），位列AA文生图总榜开放权重模型第一。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/034/198.htm",
+            "title_original": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
+            "excerpt": "IT之家 11 月 29 日消息，蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型 ，新版提升了复杂构图、光照表现和文字渲染能力，可用于生成电商主图、界面设计稿和空间效果图。 据介绍，上一代图层分解模型 Ming-Image-0.1-Design-Layer（6B）已能将设计图拆成透明图层，本轮升级进一步细化到角色部件，为后续编辑和动效制作提供素材。 Artificial Analysis 的文生图榜单 AA-Image-T2I v2.1 显示， Ming-Image-0.2-Design 位列文生图总榜开放权重模型第一 。 据介绍，新版图层分解模型 Layer 分层细化到角色部件，动效师可以按动作需求分…",
+            "is_foreign": false
+          },
+          {
+            "title": "谷歌改版取消搜索按钮等动态",
+            "summary": "[[谷歌]]改版取消标志性搜索按钮；[[马斯克]]称[[特斯拉]]FSD将推点到即走；《GTA 6》首周收入47亿美元。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/374627",
+            "title_original": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
+            "excerpt": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 \n 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。 \n 作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起。该机型首销期（首销日 + 后三天）销量接近 20 万台。 \n 另外，市场调查机构集邦咨询（TrendForce）在 10 月 28 日发布博文，预估 2026 年…",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": []
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "alesha-pro/llm.asm",
+            "url": "https://github.com/alesha-pro/llm.asm",
+            "intro": "用汇编语言手写的小型 AI 模型，能塞进几十 KB 里跑起来。",
+            "features": [
+              "在极小体积里运行 Qwen3 模型做文字生成",
+              "可做成能直接启动的迷你操作系统",
+              "附带从零训练小模型的工具和界面"
+            ],
+            "guide": "面向折腾硬件的技术爱好者，需要自己编译汇编代码并在 x86-64 机器上运行，README 未给出面向普通用户的安装命令。",
+            "steps": [],
+            "install": "",
+            "summary": "用汇编语言手写的小型 AI 模型，能塞进几十 KB 里跑起来。",
+            "source": "GitHub",
+            "stars": "3687",
+            "language": "Python",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+            "is_foreign": true
+          },
+          {
+            "title": "KKKKhazix/agent-autoloop",
+            "url": "https://github.com/KKKKhazix/agent-autoloop",
+            "intro": "让命令行 AI 助手在后台自己接活干，拿不准时才发消息问你。",
+            "features": [
+              "定时或事件触发后自动派活给 AI 助手",
+              "需要你拍板时推送到飞书、钉钉等",
+              "一行命令查看进度和花费"
+            ],
+            "guide": "装在本机 Windows、Mac 或 Linux 上，需先装 Node 24、Git 和一个已登录的命令行 AI 助手，用一条安装命令即可跑起来。",
+            "steps": [
+              "先安装 Node 24 或更新版本和 Git",
+              "准备一个已登录的命令行 AI 助手",
+              "macOS/Linux 运行 curl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh | sh",
+              "运行 agent-autoloop try 试跑一遍"
+            ],
+            "install": "curl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh | sh",
+            "summary": "让命令行 AI 助手在后台自己接活干，拿不准时才发消息问你。",
+            "source": "GitHub",
+            "stars": "6841",
+            "language": "TypeScript",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+            "is_foreign": true
+          },
+          {
+            "title": "super-productivity/super-productivity",
+            "url": "https://github.com/super-productivity/super-productivity",
+            "intro": "私密离线的待办清单加计时器，帮你专注做完自己的事。",
+            "features": [
+              "输入一句话就能记下带时间的待办",
+              "用番茄钟或倒计时专注并记录用时",
+              "把完成情况导出成工时表"
+            ],
+            "guide": "可直接打开网页版用，也可下载桌面或手机 App；数据存在自己设备上，不需要注册账号。",
+            "steps": [
+              "打开官网 super-productivity.com 使用网页版",
+              "或从下载页安装对应系统的 App",
+              "输入待办并开始专注计时"
+            ],
+            "install": "",
+            "summary": "私密离线的待办清单加计时器，帮你专注做完自己的事。",
+            "source": "GitHub",
+            "stars": "24190",
+            "language": "TypeScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+            "is_foreign": true
+          },
+          {
+            "title": "obra/superpowers",
+            "url": "https://github.com/obra/superpowers",
+            "intro": "给写代码的 AI 助手装一套工作方法，让它先想清楚再动手。",
+            "features": [
+              "先和你确认需求再写代码",
+              "把方案拆成小段给你确认",
+              "按测试先行的方式推进开发"
+            ],
+            "guide": "面向使用 Claude Code、Codex、Cursor 等编程助手的人，按 README 对应客户端的说明安装技能包后即可生效。",
+            "steps": [
+              "先安装并登录一个支持的编程 AI 助手",
+              "按 README 中对应客户端的说明安装技能包",
+              "在助手里开始一个新任务体验流程"
+            ],
+            "install": "",
+            "summary": "给写代码的 AI 助手装一套工作方法，让它先想清楚再动手。",
+            "source": "GitHub",
+            "stars": "329872",
+            "language": "Shell",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "An agentic skills framework & software development methodology that works.",
+            "is_foreign": true
+          },
+          {
+            "title": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
+            "intro": "给编程 AI 助手加装技能、记忆和安全检查的增强套件。",
+            "features": [
+              "为 AI 助手补充可复用的技能",
+              "让助手记住上下文并做安全检查",
+              "支持 Claude Code、Codex、Cursor 等多种工具"
+            ],
+            "guide": "主要面向 Claude Code 用户，通过插件方式安装；README 提醒只从官方仓库、官方 npm 包或官网 ecc.tools 安装。",
+            "steps": [
+              "先安装并登录 Claude Code",
+              "按 README 用插件命令安装 ecc@ecc 插件",
+              "只从官方仓库或官网 ecc.tools 获取"
+            ],
+            "install": "",
+            "summary": "给编程 AI 助手加装技能、记忆和安全检查的增强套件。",
+            "source": "GitHub",
+            "stars": "312989",
+            "language": "JavaScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "is_foreign": true
+          }
+        ],
+        "lead": "让 AI 和效率工具更省心：后台干活、专注做事、少被打断。"
+      }
+    ]
+  }
+}
