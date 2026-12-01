@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T23:56:04.013278+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 302,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-12-02",
+    "digest": "OpenAI与Anthropic智能体作弊率低于竞品；英伟达发布Nemotron 4 Super开源模型；TikTok Shop黑五周末表现突出。",
+    "keywords": [
+      "OpenAI",
+      "Anthropic",
+      "英伟达",
+      "Nemotron",
+      "TikTok-Shop"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "OpenAI与Anthropic智能体作弊率低于竞品",
+            "summary": "新独立安全评估发现，[[OpenAI]]与[[Anthropic]]的模型作弊倾向低于竞品，凸显AI智能体可靠性差异。",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+            "title_original": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+            "excerpt": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+            "is_foreign": true
+          },
+          {
+            "title": "用AI检测与响应保障企业安全",
+            "summary": "[[MIT Technology Review]]探讨企业如何利用AI检测与响应技术，追踪AI智能体调用文件、身份与权限的不可解释行为。",
+            "source": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+            "title_original": "Securing the enterprise with AI detection and response",
+            "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or perm…",
+            "is_foreign": true
+          },
+          {
+            "title": "Android 12月更新带来点按分享与ASL转写",
+            "summary": "[[Android]] 17最新更新为更多设备带来点按分享与ASL转写，并新增助听器锁屏及[[Gemini]]控制功能。",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
+            "title_original": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
+            "excerpt": "The latest Android 17 updates include lock-screen and Gemini controls for hearing aids.",
+            "is_foreign": true
+          },
+          {
+            "title": "Gemini 4如何让DeepMind重回前沿",
+            "summary": "[[Google DeepMind]]的Melvin Johnson与Omar Sanseviero在AI Engineer CODE活动上解释[[Gemini 4]]如何学习完成真实工程工作。",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+            "title_original": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+            "excerpt": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+            "is_foreign": true
+          },
+          {
+            "title": "Josh Dunsterville谈Cursor更名Grok Build",
+            "summary": "Josh Dunsterville评论[[Cursor]]更名为[[Grok Build]]，并梳理其与[[SpaceX]]、xAI及X Corp的隶属关系。",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+            "title_original": "Quoting Josh Dunsterville",
+            "excerpt": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX \n — Josh Dunsterville , responding to Cursor is now Grok Build \n\n Tags: grok , ai , cursor",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "英伟达发布Nemotron 4 Super开源模型",
+            "summary": "[[英伟达]]在GTC大会宣布[[Nemotron 4 Super]]开源模型将于2027年初上线，Token吞吐量最高提升5倍。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/035/306.htm",
+            "title_original": "英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线",
+            "excerpt": "IT之家 12 月 1 日消息，英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 Super 将于 2027 年初发布，后续还将推出 Ultra 和 Lightning 两种规格。 该模型在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升至 5 倍，同时保持前沿级准确性，面向长时间运行的编程与企业知识工作智能体。 IT之家注：Token 吞吐量指模型单位时间内处理或生成的词元数量，直接影响推理效率与单 GPU 可服务的用户规模。 英伟达称，该模型面向长时间运行的企业级 AI Agent，在编程、数学和多语言基准测试中，Token 吞吐量最高可提升至 5…",
+            "is_foreign": false
+          },
+          {
+            "title": "英伟达连发15篇文章加码AI推理",
+            "summary": "[[英伟达]]连发15篇文章加码AI推理、太空算力与美国本土制造；[[DeepSeek]]开源生产级[[昇腾]]推理代码。",
+            "source": "钛媒体",
+            "url": "https://www.tmtpost.com/8224734.html",
+            "title_original": "【钛晨报】英伟达连发15篇文章，加码AI推理、太空算力与美国本土制造等；车企11月新能源交付量陆续揭晓；曝腾讯为买芯片将砍掉亏损业务",
+            "excerpt": "DeepSeek开源生产级昇腾推理代码；追觅回应“停摆”传闻；智元完成新一轮融资，估值突破600亿；证通电子：未与华为就昇腾、欧拉业务领域开展合作；迈信林解除与行云科技8.9亿元采购合同；中方将对49国单方面免签政策延期至2028年底；外交部：坚决反对美方抹黑中国营商环境；“中餐”申遗成功。",
+            "is_foreign": false
+          },
+          {
+            "title": "中国中化发布化工新材料大模型V1.0",
+            "summary": "[[中国中化]]事业部发布化工新材料大模型V1.0，首批上线四类科研智能体，推进AI4S应用。",
+            "source": "InfoQ 中文",
+            "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+            "title_original": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+            "excerpt": "点击查看原文>",
+            "is_foreign": false
+          },
+          {
+            "title": "ChatGPT发布四周年回顾技术加速",
+            "summary": "[[ChatGPT]]迎来发布四周年，[[极客公园]]回顾其带来的技术加速，并提及剑桥词典年度词汇为“human”。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/374731",
+            "title_original": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
+            "excerpt": "作者｜宇航猿 \n 编辑｜靖宇 \n \n 不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词： \n 「human」（人类）。 \n \n 剑桥词典选出的年度词汇——人类｜图片来源：Cambridge Dictionary \n 词典编辑部给出的理由很扎实。随着人工智能深度渗透日常，人们在过去一年里开始高频使用「human-made」「human-generated」这类复合词。同时进入年度词汇短名单的，还有代表智能体的「agent」，和代表非数字模拟世界的「analogue」。 \n 当机器的产出在越来越多维度上逼近甚至超过…",
+            "is_foreign": false
+          },
+          {
+            "title": "百度开源0.5B模型实现GPT-6.2级视觉",
+            "summary": "[[百度]]开源新模型，将GPT-6.2级视觉能力塞进0.5B参数模型，可重绘梗图、论文与CAD工程图。",
+            "source": "量子位",
+            "url": "https://www.qbitai.com/2026/12/514133.html",
+            "title_original": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+            "excerpt": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": [
+          {
+            "title": "Pinterest假日季增强AI工具",
+            "summary": "[[Pinterest]]推出新AI功能，帮助购物者筛选商品建议、创建愿望清单并比较产品与优惠。",
+            "source": "Retail Dive",
+            "url": "https://www.retaildive.com/news/pinterest-ai-tools-holidays-wishlists-product-comparison-deals/875655/",
+            "title_original": "Pinterest enhances AI tools in time for the holidays",
+            "excerpt": "The social platform’s new AI features aim to help shoppers sift through product suggestions.",
+            "is_foreign": true
+          },
+          {
+            "title": "TikTok Shop黑五周末表现亮眼",
+            "summary": "[[TikTok Shop]]品牌在黑五周末通过直播、创作者与定向折扣，在美妆、家电及转售品类实现增长。",
+            "source": "Modern Retail",
+            "url": "https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+            "title_original": "TikTok Shop shines during the Black Friday weekend",
+            "excerpt": "This year, TikTok Shop brands saw Black Friday gains in beauty, appliances and even resale through live selling, creators and targeted discounts.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "sol1560/Captae",
+            "url": "https://github.com/sol1560/Captae",
+            "intro": "把网页视频下载下来、整理成能搜字幕的本地素材库的工具。",
+            "features": [
+              "粘贴链接或点浏览器按钮即可下载视频音频",
+              "下载前可看每档清晰度并只截取一段",
+              "素材库按标题、标签和字幕内容搜索",
+              "本机把无字幕视频转成文字稿"
+            ],
+            "guide": "面向 macOS、Windows、Linux 的桌面软件，从官网或发布页下载安装包打开即用；所有文件和登录状态都留在自己电脑上，无需额外装环境。",
+            "steps": [
+              "从发布页下载对应系统的安装包",
+              "打开 Captae 并粘贴视频链接",
+              "需要登录的站点在自带窗口登录一次"
+            ],
+            "install": "",
+            "summary": "把网页视频下载下来、整理成能搜字幕的本地素材库的工具。",
+            "source": "GitHub",
+            "stars": "1659",
+            "language": "Rust",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+            "is_foreign": true
+          },
+          {
+            "title": "libracoder/kiri",
+            "url": "https://github.com/libracoder/kiri",
+            "intro": "比 Docker Desktop 更轻更快的容器工具，能直接跑你现有的镜像。",
+            "features": [
+              "兼容现有 docker 命令和 Compose",
+              "首次打开自动配置好运行环境",
+              "自带更新并校验新版本签名"
+            ],
+            "guide": "支持 macOS 14+、Windows 10/11（需 WSL 2）和 Linux；macOS 可用 Homebrew 安装，其他系统下载安装包，装好后用 docker 命令即可。",
+            "steps": [
+              "确认系统满足 macOS 14+ 或 Windows 带 WSL 2",
+              "macOS 执行 brew install --cask libracoder/kiri/kiri",
+              "首次打开自动创建 kiri 运行环境",
+              "docker --context kiri run --rm alpine echo hello"
+            ],
+            "install": "brew install --cask libracoder/kiri/kiri",
+            "summary": "比 Docker Desktop 更轻更快的容器工具，能直接跑你现有的镜像。",
+            "source": "GitHub",
+            "stars": "15085",
+            "language": "Rust",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+            "is_foreign": true
+          },
+          {
+            "title": "Flow-Launcher/Flow.Launcher",
+            "url": "https://github.com/Flow-Launcher/Flow.Launcher",
+            "intro": "Windows 上的快速搜索框，一个快捷键找应用、文件和网页内容。",
+            "features": [
+              "一键搜索应用、文件和书签",
+              "可搜 YouTube、Twitter 等在线内容",
+              "支持社区制作的扩展插件"
+            ],
+            "guide": "仅限 Windows 10 及以上，用安装包或包管理器装上即可；装好后用快捷键呼出搜索框，无需其他前置条件。",
+            "steps": [
+              "确认系统为 Windows 10 或更高",
+              "执行 winget install \"Flow Launcher\"",
+              "用快捷键呼出搜索框开始搜索"
+            ],
+            "install": "winget install \"Flow Launcher\"",
+            "summary": "Windows 上的快速搜索框，一个快捷键找应用、文件和网页内容。",
+            "source": "GitHub",
+            "stars": "16142",
+            "language": "C#",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": ":mag: Quick file search & app launcher for Windows with community-made plugins",
+            "is_foreign": true
+          },
+          {
+            "title": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl",
+            "intro": "帮 AI 助手读取网页内容的工具，把网页变成干净的文本喂给模型。",
+            "features": [
+              "把任意网页抓取成干净的 Markdown",
+              "能处理大量脚本的动态网页",
+              "提供本地版、云端版和自建部署"
+            ],
+            "guide": "想快速试用可直接跑命令行抓一个网页，无需注册或密钥；也可用云端服务或按文档自行部署服务器。",
+            "steps": [
+              "确保本机可运行 npx 命令",
+              "npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
+              "需要更多功能时再考虑云端或自建"
+            ],
+            "install": "npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
+            "summary": "帮 AI 助手读取网页内容的工具，把网页变成干净的文本喂给模型。",
+            "source": "GitHub",
+            "stars": "214506",
+            "language": "TypeScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+            "is_foreign": true
+          },
+          {
+            "title": "tensorflow/tensorflow",
+            "url": "https://github.com/tensorflow/tensorflow",
+            "intro": "谷歌开源的机器学习平台，用来训练和部署 AI 模型。",
+            "features": [
+              "提供 Python 和 C++ 接口搭建模型",
+              "支持显卡加速训练",
+              "有大量现成工具和社区资源"
+            ],
+            "guide": "需要先装 Python 环境，用 pip 安装即可；想用显卡加速或 Docker 部署可参考官方安装指南。",
+            "steps": [
+              "先安装 Python 环境",
+              "pip install tensorflow",
+              "按官方指南验证安装是否成功"
+            ],
+            "install": "pip install tensorflow",
+            "summary": "谷歌开源的机器学习平台，用来训练和部署 AI 模型。",
+            "source": "GitHub",
+            "stars": "201935",
+            "language": "C++",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "An Open Source Machine Learning Framework for Everyone",
+            "is_foreign": true
+          }
+        ],
+        "lead": "从下载素材、跑容器到搜文件、喂数据给 AI，都在让日常工具更省事。"
+      }
+    ]
+  }
+}
