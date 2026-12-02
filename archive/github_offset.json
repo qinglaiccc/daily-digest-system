@@ -1,5 +1,5 @@
 {
-  "classic_offset": 8,
+  "classic_offset": 10,
   "classic_cycle": 0,
   "classic_pool": [
     "morluto/rea",
@@ -138,9 +138,6 @@
   ],
   "classic_pool_built": "2026-11-28T23:58:18.877133+00:00",
   "recent_trending": [
-    "danielmiessler/LifeOS",
-    "sybil-solutions/inference-optimisation-skill",
-    "RoutineMiku/apkstart",
     "YishenTu/claudian",
     "bookwjitchieni1986/blender-ai-mcp-addon",
     "l0ng-ai/openidea",
@@ -177,12 +174,15 @@
     "wavetermdev/waveterm",
     "sol1560/Captae",
     "libracoder/kiri",
-    "Flow-Launcher/Flow.Launcher"
+    "Flow-Launcher/Flow.Launcher",
+    "Nwflower/Reims-Go",
+    "erkamyaman/rust-anything",
+    "ActivityWatch/activitywatch"
   ],
-  "last_run_date": "2026-12-01",
+  "last_run_date": "2026-12-02",
   "last_classic": [
-    "firecrawl/firecrawl",
-    "tensorflow/tensorflow"
+    "DietrichGebert/ponytail",
+    "ohmyzsh/ohmyzsh"
   ],
-  "updated_at": "2026-12-01T23:55:51.129912+00:00"
+  "updated_at": "2026-12-02T23:55:39.831997+00:00"
 }

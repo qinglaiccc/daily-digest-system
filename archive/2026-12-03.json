@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T23:55:51.804615+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 275,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-12-03",
+    "digest": "谷歌发布Gemini 4语音模型，OpenAI模型通过英国网络安全测试，工信部拟制定人形机器人伦理标准。",
+    "keywords": [
+      "Gemini",
+      "OpenAI",
+      "人形机器人",
+      "Anthropic",
+      "腾讯混元"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "Lumine2 登上 HuggingFace 热门模型榜",
+            "summary": "[[LumineResearch]] 发布多模态模型 [[Lumine2]]，登 HuggingFace 热门榜，获 180 个点赞、39 次下载。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/LumineResearch/Lumine2",
+            "title_original": "LumineResearch/Lumine2 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 133）**新发布**。类型 image-text-to-text。likes 180，下载 39。标签：safetensors、qwen3_5、game-agent、generalist-agent、keyboard-and-mouse、multimodal。",
+            "is_foreign": true
+          },
+          {
+            "title": "Ora 获 7500 万美元融资",
+            "summary": "[[Ora]] 获 [[Sequoia]]、[[Index]] 与 [[Bessemer]] 投资的 7500 万美元，成立六个月估值达 4.35 亿美元。",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+            "title_original": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+            "excerpt": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+            "is_foreign": true
+          },
+          {
+            "title": "谷歌发布 Gemini 4 语音模型",
+            "summary": "[[Google]] 推出 [[Gemini 4]] Live 语音模型，响应速度较上代提升三倍，并向开发者开放主动视频功能。",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+            "title_original": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+            "excerpt": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+            "is_foreign": true
+          },
+          {
+            "title": "谷歌推出 Gemini 4 Live 翻译版",
+            "summary": "[[Google]] 发布 [[Gemini 4]] Live 与 Gemini 4 Live Translate，语音模型速度大幅提升。",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+            "title_original": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+            "excerpt": "Google's voice models are finally getting the Gemini 4 treatment.",
+            "is_foreign": true
+          },
+          {
+            "title": "GPT-6.2 Astra 通过英国网络安全测试",
+            "summary": "[[OpenAI]] 的 [[GPT-6.2 Astra]] 五小时内通过英国最严网络安全测试，[[AISI]] 预期其可维持更久。",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+            "title_original": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+            "excerpt": "AISI expected its test to hold \"for a lot longer.\"",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "工信部拟制定人形机器人伦理标准",
+            "summary": "[[工信部]] 公示《人形机器人伦理设计要求》强制性国标计划，要求开机提示身份、限制过度情感陪伴。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/036/037.htm",
+            "title_original": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+            "excerpt": "IT之家 12 月 2 日消息，据央视新闻报道，工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。 本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系， 补齐国内人形机器人伦理领域强制标准空白 。 当前人形机器人依托大模型、多模态感知与云边端协同技术快速渗透家庭陪护、养老医疗、儿童看护、公共服务等高频人机贴身交互场景，行业长期缺少统一刚性伦理规范。 IT之家获悉，本次拟制定的标准将围绕人形机器人伦理治理需求，制定覆盖数据隐私、算法、人机交互、社会公平、责任追溯等伦理设计规范，划定研发、生产、运营、监管、回收各方管理框架，规范数据隐私全流程管…",
+            "is_foreign": false
+          },
+          {
+            "title": "云计算厂商发布首个开源大模型",
+            "summary": "某云计算厂商发布首个开源大模型，参数达万亿级，推理速度 2200 Token/s。",
+            "source": "量子位",
+            "url": "https://www.qbitai.com/2026/12/514404.html",
+            "title_original": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+            "excerpt": "万亿参数，2200 Token/s",
+            "is_foreign": false
+          },
+          {
+            "title": "Claude 对国产 AI 芯片拒答率 80%",
+            "summary": "开发者测试显示，[[Claude]] 在 238 次调用中 16 次拒绝涉及国产 AI 芯片或框架的提问，拒答率 80%。",
+            "source": "199IT",
+            "url": "http://www.199it.com/archives/1866953.html",
+            "title_original": "harris-nyc：238次调用中Claude对国产AI芯片/框架拒答16次",
+            "excerpt": "开发者harris-nyc公开Refusal Map测试：238次API调用中，20次涉及国产AI芯片或框架，16次明确拒绝，拒答率80%；华为昇腾三题全拒，寒武纪、壁仞结果不一，拒因指向违反Anthropic竞争性模型条款。",
+            "is_foreign": false
+          },
+          {
+            "title": "Quick BI 数据分析智能体工程实践",
+            "summary": "[[Quick BI]] 分享数据分析智能体的可靠工程实践。",
+            "source": "InfoQ 中文",
+            "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
+            "title_original": "Quick BI 数据分析智能体的可靠工程实践",
+            "excerpt": "点击查看原文>",
+            "is_foreign": false
+          },
+          {
+            "title": "钛晨报：混元 Hy4 调用破百万亿",
+            "summary": "[[腾讯混元]] Hy4 单日 Tokens 调用破 100 万亿；[[比亚迪]] 与 [[速卖通]] 达成出海合作，首站英国。",
+            "source": "钛媒体",
+            "url": "https://www.tmtpost.com/8226664.html",
+            "title_original": "【钛晨报】事关基础教育，中办、国办部署5方面17项重点任务；国务院国资委：经国务院批准，组建中国特种化工集团有限公司；沃伦·巴菲特逝世，享年96岁",
+            "excerpt": "腾讯混元 Hy4 单日 Tokens 调用破 100 万亿；比亚迪与速卖通达成出海合作，首站落地英国；OpenAI正式推出新模型GPT-6.2 Cyber；中国将实施“人工智能+城市治理”行动；工信部：组织开展“智赋万企”人工智能赋能中小企业全国行活动；国务院国资委：新建第四批9个中央企业创新联合体；体育总局：改革完善竞技体育管理体制和运行机制；央行：11月中期借贷便利（MLF）净回笼2000亿元；今年以来140只新股发行募资2311.12亿元；多平台客服回应“2027年电脑数码国补取消”传闻：暂未接到相关通知",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": []
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "Nwflower/Reims-Go",
+            "url": "https://github.com/Nwflower/Reims-Go",
+            "intro": "在 Windows 电脑上装一个带图形加速的 macOS 虚拟机，一个窗口搞定。",
+            "features": [
+              "用 Windows 显卡给 macOS 图形加速",
+              "安装过程不用敲命令，点一下就行",
+              "剪贴板、共享文件夹、拖拽传文件互通",
+              "支持一键还原和快速克隆虚拟机"
+            ],
+            "guide": "需要 64 位 Win10/11、BIOS 开启虚拟化、支持 Vulkan 的独立显卡、16GB 内存和 150GB 空闲磁盘。从 Releases 下载可执行文件双击即可。",
+            "steps": [
+              "确认 BIOS 已开启虚拟化",
+              "准备支持 Vulkan 的独立显卡和 16GB 内存",
+              "系统盘外留出至少 150GB 空闲空间",
+              "从 Releases 下载可执行文件并双击运行"
+            ],
+            "install": "",
+            "summary": "在 Windows 电脑上装一个带图形加速的 macOS 虚拟机，一个窗口搞定。",
+            "source": "GitHub",
+            "stars": "1764",
+            "language": "Go",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+            "is_foreign": true
+          },
+          {
+            "title": "erkamyaman/rust-anything",
+            "url": "https://github.com/erkamyaman/rust-anything",
+            "intro": "把现有应用一块块改写成 Rust 代码，每步都和原版对比确认行为一致。",
+            "features": [
+              "支持十多种主流编程语言的项目迁移",
+              "每改一步都对照原程序检查行为",
+              "接入 Claude Code、Cursor 等 AI 编程工具",
+              "用检查关卡确认迁移结果是否通过"
+            ],
+            "guide": "需要先装好 Node 或 Rust 环境，再运行安装命令并执行 setup 接入你的 AI 编程助手，然后让它开始迁移。",
+            "steps": [
+              "npm i -g rust-anything",
+              "rust-anything setup",
+              "rust-anything go --",
+              "等 rust-anything gate 通过"
+            ],
+            "install": "npm i -g rust-anything",
+            "summary": "把现有应用一块块改写成 Rust 代码，每步都和原版对比确认行为一致。",
+            "source": "GitHub",
+            "stars": "13111",
+            "language": "Rust",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+            "is_foreign": true
+          },
+          {
+            "title": "ActivityWatch/activitywatch",
+            "url": "https://github.com/ActivityWatch/activitywatch",
+            "intro": "自动记录你电脑上在用什么软件、看什么网页，帮你弄清时间花在哪。",
+            "features": [
+              "记录当前使用的软件和窗口标题",
+              "记录浏览器标签页标题和网址",
+              "根据键鼠活动判断你是否离开",
+              "数据存在本地，由你自己掌控"
+            ],
+            "guide": "从官网或 Releases 下载对应系统的安装包，装好后在本地运行，数据保存在自己电脑上，不需要注册账号。",
+            "steps": [
+              "访问官网或 Releases 页面",
+              "下载对应系统的安装包",
+              "安装并启动应用",
+              "打开本地面板查看时间记录"
+            ],
+            "install": "",
+            "summary": "自动记录你电脑上在用什么软件、看什么网页，帮你弄清时间花在哪。",
+            "source": "GitHub",
+            "stars": "19933",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
+            "is_foreign": true
+          },
+          {
+            "title": "DietrichGebert/ponytail",
+            "url": "https://github.com/DietrichGebert/ponytail",
+            "intro": "给 AI 编程助手加一条规则：只写任务真正需要的代码，别堆砌。",
+            "features": [
+              "让 AI 少写冗余代码、少花时间和费用",
+              "保留校验、错误处理和安全逻辑",
+              "可接入 Claude Code、Cursor 等工具",
+              "附带基准测试结果供参考"
+            ],
+            "guide": "README 未给出具体安装命令，只说明它是给 AI 编程助手用的技能/插件，可访问官网了解接入方式。",
+            "steps": [],
+            "install": "",
+            "summary": "给 AI 编程助手加一条规则：只写任务真正需要的代码，别堆砌。",
+            "source": "GitHub",
+            "stars": "203642",
+            "language": "JavaScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "is_foreign": true
+          },
+          {
+            "title": "ohmyzsh/ohmyzsh",
+            "url": "https://github.com/ohmyzsh/ohmyzsh",
+            "intro": "给命令行终端换上一套好用的配置，自带大量插件和主题。",
+            "features": [
+              "几百个插件扩展终端功能",
+              "多种主题美化命令提示符",
+              "社区维护，两千多位贡献者",
+              "支持 macOS、Linux 等系统"
+            ],
+            "guide": "需要先安装 zsh，然后用一条安装脚本命令装好，之后在配置文件里启用插件和主题即可。",
+            "steps": [
+              "先安装 zsh",
+              "运行 README 中的安装脚本",
+              "在配置文件中启用插件和主题"
+            ],
+            "install": "",
+            "summary": "给命令行终端换上一套好用的配置，自带大量插件和主题。",
+            "source": "GitHub",
+            "stars": "191084",
+            "language": "Shell",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice…",
+            "is_foreign": true
+          }
+        ],
+        "lead": "让电脑更好用：跑虚拟机、迁移代码、记录时间、管终端、省 AI 开销"
+      }
+    ]
+  }
+}
