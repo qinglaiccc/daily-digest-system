@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T23:55:56.982690+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 288,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-12-04",
+    "digest": "OpenAI周活达12亿，MiniMax发布M4，谷歌推AI游戏工具",
+    "keywords": [
+      "OpenAI",
+      "MiniMax",
+      "DeepSeek",
+      "Google",
+      "Walmart"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "RecursiveSI flint-v1.1 登 HuggingFace 热门榜",
+            "summary": "[[RecursiveSI]] 的 [[flint-v1.1]] 登上 [[HuggingFace]] 热门模型榜，获 136 个点赞、693 次下载。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+            "title_original": "RecursiveSI/flint-v1.1 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 106）**新发布**。类型 text-generation。likes 136，下载 693。标签：transformers、safetensors、flint、text-generation、conversational、license:apache-2.0。",
+            "is_foreign": true
+          },
+          {
+            "title": "谷歌推出 AI 游戏创作工具 Pillowfort",
+            "summary": "[[Google]] 发布实验性 AI 游戏工具 [[Pillowfort]]，由 [[Gemini 4]] 驱动，支持创建发布 2D 和 3D 游戏。",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+            "title_original": "Google has a new game-making tool for ‘co-creation’ with AI",
+            "excerpt": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate…",
+            "is_foreign": true
+          },
+          {
+            "title": "748B DeepSeek-v4.1-Flash 单卡运行",
+            "summary": "[[DeepSeek-v4.1-Flash]] 未修改版本在单张 [[RTX 4090]] 上运行，相关文章在 [[Hacker News]] 获 117 分。",
+            "source": "Hacker News",
+            "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+            "title_original": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "excerpt": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 \n Comments URL: https://news.ycombinator.com/item?id=50751970 \n Points: 117 \n # Comments: 27",
+            "is_foreign": true
+          },
+          {
+            "title": "AI 关键指标 GPU 租赁价格未转红",
+            "summary": "[[TechCrunch]] 报道，GPU 租赁价格保持稳定，市场正评估 [[Nvidia]] 的状况。",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+            "title_original": "The most important indicator in AI hasn’t turned red yet",
+            "excerpt": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+            "is_foreign": true
+          },
+          {
+            "title": "Meta 不排除为 Muse AI 推出类手机设备",
+            "summary": "[[Meta]] 表示不排除为 [[Muse AI]] 推出类手机设备，视其为多设备生态中心。",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+            "title_original": "Meta won't rule out a phone-like device for Muse AI",
+            "excerpt": "The company increasingly sees Muse as the center of a constellation of devices.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "MiniMax 发布旗舰模型 M4",
+            "summary": "[[MiniMax]] 发布 [[M4]] 大模型，总参数 2.74 万亿，长程编码提升，适配 [[华为 950DT]] 等国产芯片。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/036/619.htm",
+            "title_original": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片",
+            "excerpt": "IT之家 12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。 该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持百万 Token 上下文，是其迄今训练过的最智能模型。 据介绍，M4 现已经过大规模强化学习，M4 在长程编码任务上的表现得到提升，同时在专业知识、芯片设计、金融商业、3D 建模与视频制作以及电脑操作等任务上展现出国内模型与开源模型的前沿水平。 据官方介绍，M4 能够在大型代码库中连续数小时稳定推进复杂的工程任务。基于其编码能力底座，M4 展现了被称为“Codi…",
+            "is_foreign": false
+          },
+          {
+            "title": "DeepSeek 发布开源 AI 风险管控文件",
+            "summary": "[[DeepSeek]] 发布《AI 系统性风险管理政策摘要》，设三道防线，或为未来更强模型设开源门槛。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/036/622.htm",
+            "title_original": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+            "excerpt": "IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《 DeepSeek AI 系统性风险管理政策摘要 》文件。 文件提到，随着人工智能技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用人工智能模型可能已显现出引发系统性后果的风险潜力。此类风险通常被称为系统性风险、前沿风险（以下统称“系统性风险”）。 此次发布的政策旨在建立一套系统化、可操作、可演进的风险评估与管理框架， 用以识别、衡量和缓解本团队在模型全生命周期中可能面临的上述系统性风险 。 IT之家注意到，政策聚焦于 DeepSeek 所研发模型因其高影响力双重用途能力而可能产生的系统性风险，同时还制定…",
+            "is_foreign": false
+          },
+          {
+            "title": "DeepSeek 开源昇腾生产级推理代码",
+            "summary": "[[DeepSeek]] 开源 [[DeepInfer]] 昇腾平台推理代码，已承接 [[DeepSeek V4.1 Flash]] 实际用户流量。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/374816",
+            "title_original": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
+            "excerpt": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量 \n \n 12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。 \n 根据 DeepSeek 披露的线上数据，在指定昇腾机型、平均输入约 9.84 万 Token 的条件下，首字响应时间的中位数为 277 毫秒，单路输出速度约为每秒 138 个 Token。这些指标对应其公布的具体运行条件。 \n 报道同时指出，本次开放的是推理框架，并非可直…",
+            "is_foreign": false
+          },
+          {
+            "title": "OpenAI ChatGPT 周活达 12 亿",
+            "summary": "[[OpenAI]] 宣布 [[ChatGPT]] 周活跃用户达 12 亿，付费订阅用户突破 1 亿，季度营收 100 亿美元。",
+            "source": "199IT",
+            "url": "http://www.199it.com/archives/1867154.html",
+            "title_original": "OpenAI：2026年12月2日ChatGPT周活跃用户达12亿，付费订阅用户突破1亿",
+            "excerpt": "据财联社报道，当地时间12月2日，OpenAI在新闻发布会上宣布，ChatGPT每周活跃用户已达12亿，付费订阅用户突破1亿。同时，OpenAI扩大个人智能体产品Dots的开放范围，Plus订阅用户及企业客户也将获得使用权限。Dots目前支持超过1万款插件，可跨平台完成任务。OpenAI首席财务官Sarah Friar表示公司季度营收达100亿美元，而竞争对手Anthropic上季度营收为170亿美元。",
+            "is_foreign": false
+          },
+          {
+            "title": "国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+            "summary": "[[InfoQ]] 发布 [[Spark-Audio 1.0]] 实测，称其为国内 SOTA 语音模型，可识别情绪。",
+            "source": "InfoQ 中文",
+            "url": "https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo?utm_source=rss&utm_medium=article",
+            "title_original": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+            "excerpt": "点击查看原文>",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": [
+          {
+            "title": "2027 年 AI 购物代理仍将稀少",
+            "summary": "[[Retail Dive]] 研究称 2027 年少数消费者愿让 AI 代理全权购物，但零售商已在准备。",
+            "source": "Retail Dive",
+            "url": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178/",
+            "title_original": "AI power shoppers will remain scant in 2027, but that’s not stopping retailers",
+            "excerpt": "A small portion of consumers will be comfortable giving autonomous agents full purchasing power in the near future, but retailers are preparing for them anyway, a new study finds.",
+            "is_foreign": true
+          },
+          {
+            "title": "沃尔玛 Shop to Light 或影响商品发现",
+            "summary": "[[Walmart]] 推出 [[Shop to Light]] 亮灯标签，分析师认为提效但可能妨碍商品发现。",
+            "source": "Modern Retail",
+            "url": "https://www.modernretail.co/operations/walmarts-shop-to-light-may-hinder-discovery-but-it-has-its-wins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+            "title_original": "Walmart’s Shop to Light may hinder discovery, but it has its wins",
+            "excerpt": "Big-box retailers are, well, big. To make its aisles a little more navigable, Walmart officially debuted light-up labels in October that illuminate a shopper's desired product on the shelf. As efficient as the feature is, analysts agree it could hamper discovery.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "wrong-nebula/forma",
+            "url": "https://github.com/wrong-nebula/forma",
+            "intro": "给 AI 助手用的超小 3D 建模工具，替代笨重的 Blender 命令行。",
+            "features": [
+              "用文字指令让 AI 直接生成 3D 模型",
+              "自带预览渲染，不用额外显卡",
+              "体积仅约 1.7 MB，启动极快",
+              "支持导出常见 3D 文件格式"
+            ],
+            "guide": "面向开发者和 AI 工具集成者，需在本地运行命令行程序或接入 AI 助手；README 未给出具体安装命令，需自行查看文档。",
+            "steps": [],
+            "install": "",
+            "summary": "给 AI 助手用的超小 3D 建模工具，替代笨重的 Blender 命令行。",
+            "source": "GitHub",
+            "stars": "4980",
+            "language": "Rust",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+            "is_foreign": true
+          },
+          {
+            "title": "simplexai-labs/linger",
+            "url": "https://github.com/simplexai-labs/linger",
+            "intro": "完全跑在自己电脑上的私人 AI 助手，不花云端费用、数据不出门。",
+            "features": [
+              "在普通电脑上本地运行大模型",
+              "记住重要信息并主动帮忙做事",
+              "数据留在本机，不上传云端",
+              "支持接入多种本地模型"
+            ],
+            "guide": "需下载桌面应用并安装到 Mac 或 Windows 电脑，对显卡和内存有一定要求；具体安装步骤 README 未给出命令，建议访问官网查看。",
+            "steps": [
+              "访问官网 heylinger.com 下载桌面应用",
+              "按官网指引安装并启动"
+            ],
+            "install": "",
+            "summary": "完全跑在自己电脑上的私人 AI 助手，不花云端费用、数据不出门。",
+            "source": "GitHub",
+            "stars": "6000",
+            "language": "TypeScript",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can ru…",
+            "is_foreign": true
+          },
+          {
+            "title": "espanso/espanso",
+            "url": "https://github.com/espanso/espanso",
+            "intro": "打字时自动把简写替换成常用句子、表情或脚本的跨平台小工具。",
+            "features": [
+              "输入关键词自动展开成整段文字",
+              "支持表情、图片和日期自动填充",
+              "可运行自定义脚本和命令",
+              "所有数据本地保存，不联网"
+            ],
+            "guide": "需先安装对应系统的版本（Windows/macOS/Linux），装好后编辑配置文件添加自己的替换规则即可使用。",
+            "steps": [
+              "从官网 espanso.org 下载对应系统安装包",
+              "安装后编辑配置文件添加替换规则"
+            ],
+            "install": "",
+            "summary": "打字时自动把简写替换成常用句子、表情或脚本的跨平台小工具。",
+            "source": "GitHub",
+            "stars": "14876",
+            "language": "Rust",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "A Privacy-first, Cross-platform Text Expander written in Rust",
+            "is_foreign": true
+          },
+          {
+            "title": "Significant-Gravitas/AutoGPT",
+            "url": "https://github.com/Significant-Gravitas/AutoGPT",
+            "intro": "给你配一队 AI 专家，用大白话交代任务，它们分工帮你干活。",
+            "features": [
+              "用自然语言给 AI 团队派活",
+              "内置内容、销售、研究等角色专家",
+              "可自定义专家角色和技能",
+              "支持云端托管或自己部署"
+            ],
+            "guide": "可直接注册官网试用，也可自行部署；自托管需准备 Python 环境和模型访问权限，README 未给出具体安装命令。",
+            "steps": [
+              "访问官网 agpt.co 注册试用",
+              "或按官网自托管文档准备环境"
+            ],
+            "install": "",
+            "summary": "给你配一队 AI 专家，用大白话交代任务，它们分工帮你干活。",
+            "source": "GitHub",
+            "stars": "188271",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+            "is_foreign": true
+          },
+          {
+            "title": "f/prompts.chat",
+            "url": "https://github.com/f/prompts.chat",
+            "intro": "全球最大的开源 AI 提示词库，帮你找到好用的提问模板。",
+            "features": [
+              "浏览和搜索海量现成提示词",
+              "支持 ChatGPT、Claude、Gemini 等",
+              "可自托管给团队内部使用",
+              "提供 CSV 等数据格式下载"
+            ],
+            "guide": "打开官网即可在线浏览使用；想给团队私有部署可参考 README 的自托管说明，需一定技术基础。",
+            "steps": [
+              "访问 prompts.chat 在线浏览提示词",
+              "需要私有部署时参考 README 自托管章节"
+            ],
+            "install": "",
+            "summary": "全球最大的开源 AI 提示词库，帮你找到好用的提问模板。",
+            "source": "GitHub",
+            "stars": "179204",
+            "language": "MDX",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+            "is_foreign": true
+          }
+        ],
+        "lead": "让 AI 更省资源、更贴近日常：本地跑模型、小体积建模、少打字、管好提示词。"
+      }
+    ]
+  }
+}
