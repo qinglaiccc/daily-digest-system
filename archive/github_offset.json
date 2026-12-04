@@ -1,5 +1,5 @@
 {
-  "classic_offset": 12,
+  "classic_offset": 14,
   "classic_cycle": 0,
   "classic_pool": [
     "morluto/rea",
@@ -138,9 +138,6 @@
   ],
   "classic_pool_built": "2026-11-28T23:58:18.877133+00:00",
   "recent_trending": [
-    "streetwriters/notesnook",
-    "iamajmeena/neonclipping",
-    "Minireel/HGhub",
     "Zettlr/Zettlr",
     "EL4CTEO/fast-anything",
     "valentderah/totk-pc-recomp",
@@ -177,12 +174,15 @@
     "ActivityWatch/activitywatch",
     "wrong-nebula/forma",
     "simplexai-labs/linger",
-    "espanso/espanso"
+    "espanso/espanso",
+    "gokayfem/glsl-studies",
+    "WhiteBr1ck/agy-powertools",
+    "YishenTu/claudian"
   ],
-  "last_run_date": "2026-12-03",
+  "last_run_date": "2026-12-04",
   "last_classic": [
-    "Significant-Gravitas/AutoGPT",
-    "f/prompts.chat"
+    "huggingface/transformers",
+    "AUTOMATIC1111/stable-diffusion-webui"
   ],
-  "updated_at": "2026-12-03T23:55:44.694727+00:00"
+  "updated_at": "2026-12-04T23:55:37.797772+00:00"
 }

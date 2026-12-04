@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T23:55:46.568163+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 236,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-12-05",
+    "digest": "MiniMax发布M4旗舰模型并适配国产芯片，谷歌更新Gemini API与智能体运行引擎，腾讯发布具身智能成果Apexio-1.0。",
+    "keywords": [
+      "MiniMax",
+      "Gemini",
+      "Apexio",
+      "Qwen4",
+      "Grok"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "Qwen4-35B-A3B-abliterated-GGUF登热门榜",
+            "summary": "[[orcarouter]]发布的[[Qwen4]]-35B-A3B-abliterated-GGUF登上[[HuggingFace]]热门模型榜，获271个likes。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+            "title_original": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 138.6）**新发布**。类型 text-generation。likes 271，下载 0。标签：gguf、llama.cpp、local、qwen、qwen4、moe。",
+            "is_foreign": true
+          },
+          {
+            "title": "Qwen4-35B-A3B-Uncensored-GGUF登热门榜",
+            "summary": "[[AtomicChat]]发布的[[Qwen4]]-35B-A3B-Uncensored-GGUF登上[[HuggingFace]]热门模型榜，获227个likes。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "title_original": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 125.3）**新发布**。类型 image-text-to-text。likes 227，下载 0。标签：gguf、llama.cpp、qwen4、uncensored、abliteration、imatrix。",
+            "is_foreign": true
+          },
+          {
+            "title": "MiniMax M4基准测试登陆Artificial Analysis",
+            "summary": "[[MiniMax]] M4的基准测试结果在[[Artificial Analysis]]上线，相关讨论获27点热度。",
+            "source": "Hacker News",
+            "url": "https://artificialanalysis.ai/models/minimax-m4",
+            "title_original": "Minimax M4 Benchmarks on Artificial Analysis",
+            "excerpt": "Article URL: https://artificialanalysis.ai/models/minimax-m4 \n Comments URL: https://news.ycombinator.com/item?id=50766453 \n Points: 27 \n # Comments: 9",
+            "is_foreign": true
+          },
+          {
+            "title": "Simon Willison发布11月赞助者通讯",
+            "summary": "[[Simon Willison]]发布11月赞助者专属通讯，内容涵盖LLM拐点、工程影响及[[Claude]] Fable 5.2使用体验。",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/4/november/",
+            "title_original": "November sponsors-only newsletter",
+            "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: \n \n LLM inflection points at AIE Code Summit \n Engineering impact of LLMs on Lenny's Podcast \n My month of Claude Fable 5.2 \n External sandboxing for coding a…",
+            "is_foreign": true
+          },
+          {
+            "title": "Latent Space深度解析Grok Bot 1.0",
+            "summary": "[[Latent Space]]发布对[[Grok Bot]] 1.0的深度解析，介绍其接入团队知识库的早期测试情况。",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+            "title_original": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+            "excerpt": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "MiniMax发布M4旗舰模型",
+            "summary": "[[MiniMax]]发布原生多模态大模型M4，总参数2.74万亿，适配[[华为]]950DT等国产芯片，并上线MiniMax Code。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/374873",
+            "title_original": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+            "excerpt": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 \n 12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持百万 Token 上下文，是其迄今训练过的最智能模型。 \n 据介绍，M4 现已经过大规模强化学习，M4 在长程编码任务上的表现得到提升，同时在专业知识、芯片设计、金融商业、3D 建模与视频制作以及电脑操作等任务上展现出国内模型与开源模型的前沿水平。…",
+            "is_foreign": false
+          },
+          {
+            "title": "谷歌更新Gemini Interactions API",
+            "summary": "[[谷歌]]为[[Gemini]] Interactions API推出会话中途修改系统指令和工具列表功能，目前处于预览阶段。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/037/286.htm",
+            "title_original": "谷歌更新 Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性",
+            "excerpt": "IT之家 12 月 4 日消息，谷歌宣布已在 Gemini Interactions API 中推出会话中途修改系统指令和工具列表的功能，目前暂处于预览阶段。 开发者可以在智能体运行过程中的任意一轮添加新的系统指令，或动态调整模型可调用的工具，无需重新处理此前的完整对话历史，也不会因此产生额外的历史上下文处理成本。 在此次更新之前，长时间运行的 AI 智能体如果需要调整行为规则，通常有两种方式：一是将新指令作为用户消息发送，二是直接重写系统指令或替换工具列表。第一种方式存在指令优先级不足的问题，用户也可能通过模仿相关指令影响智能体行为；第二种方式则可能导致提示缓存失效，模型需要重新处理整段对话历史，从而增加调用成本和响应延迟。 此…",
+            "is_foreign": false
+          },
+          {
+            "title": "谷歌发布Agent Compute Engine",
+            "summary": "[[谷歌]]发布[[Agent Compute Engine]]，用于安全运行AI智能体。",
+            "source": "InfoQ 中文",
+            "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+            "title_original": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+            "excerpt": "点击查看原文>",
+            "is_foreign": false
+          },
+          {
+            "title": "八巨头呼吁升级抗量子密码标准",
+            "summary": "八家巨头呼吁升级密码标准以防范[[量子计算]]破解；[[OPPO]]与[[阿里巴巴]]深化AI合作，探索个人智能体跨应用协作。",
+            "source": "爱范儿",
+            "url": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+            "title_original": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+            "excerpt": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移\n· OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作\n· 全球 NAND 闪存营收单季创新高，出货容量环比只增 6% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+            "is_foreign": false
+          },
+          {
+            "title": "腾讯发布具身智能成果Apexio-1.0",
+            "summary": "[[腾讯]]发布具身智能成果[[Apexio-1.0]]，长程任务成功率达95%，认知成本降低74%。",
+            "source": "量子位",
+            "url": "https://www.qbitai.com/2026/12/514888.html",
+            "title_original": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+            "excerpt": "让认知与“感知行动”高效协作",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": []
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "gokayfem/glsl-studies",
+            "url": "https://github.com/gokayfem/glsl-studies",
+            "intro": "454 个用代码画出的逼真材质与自然场景合集，供做网页特效的人参考。",
+            "features": [
+              "涵盖布料、毛发、冰川、雪地等 454 种效果",
+              "每个效果都附源码和渲染预览图",
+              "可直接用于网页 3D 画面的材质参考"
+            ],
+            "guide": "这是给会写网页图形代码的人看的素材库，不是装好就能用的软件。需要懂 GLSL 着色器语言，在支持 WebGL2 的浏览器里查看和复用代码。",
+            "steps": [
+              "打开仓库浏览各分类的着色器源码",
+              "在支持 WebGL2 的浏览器中查看渲染预览",
+              "把需要的着色器代码复制到自己的网页项目"
+            ],
+            "install": "",
+            "summary": "454 个用代码画出的逼真材质与自然场景合集，供做网页特效的人参考。",
+            "source": "GitHub",
+            "stars": "1181",
+            "language": "GLSL",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+            "is_foreign": true
+          },
+          {
+            "title": "WhiteBr1ck/agy-powertools",
+            "url": "https://github.com/WhiteBr1ck/agy-powertools",
+            "intro": "给 Antigravity 2.0 客户端加装的中文界面和用量统计增强插件。",
+            "features": [
+              "把界面翻译成 13 种语言，含简繁中文",
+              "实时显示上下文用量、额度和生成速度",
+              "支持多账号切换和会话分支管理"
+            ],
+            "guide": "需要先装好 Antigravity 2.0 客户端，再按 README 的安装章节挂载插件；插件只读取本地记录，不改客户端文件。",
+            "steps": [
+              "先安装 Antigravity 2.0 客户端",
+              "按 README 安装与卸载章节挂载插件",
+              "在 Powertools 设置中调整语言和统计项"
+            ],
+            "install": "",
+            "summary": "给 Antigravity 2.0 客户端加装的中文界面和用量统计增强插件。",
+            "source": "GitHub",
+            "stars": "4647",
+            "language": "JavaScript",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+            "is_foreign": true
+          },
+          {
+            "title": "YishenTu/claudian",
+            "url": "https://github.com/YishenTu/claudian",
+            "intro": "把 AI 编程助手塞进笔记软件 Obsidian，让 AI 直接读写你的笔记。",
+            "features": [
+              "AI 能读取、搜索和修改笔记库里的文件",
+              "选中文字即可让 AI 直接改写并预览差异",
+              "可把多个会话编成项目共享记忆"
+            ],
+            "guide": "需要先装 Obsidian，再安装本插件；之后从侧边栏图标打开对话界面，按提示接入 Claude Code、Codex 等 AI 服务。",
+            "steps": [
+              "先安装 Obsidian 笔记软件",
+              "在 Obsidian 中安装 Claudian 插件",
+              "从侧边栏图标打开对话界面并接入 AI 服务"
+            ],
+            "install": "",
+            "summary": "把 AI 编程助手塞进笔记软件 Obsidian，让 AI 直接读写你的笔记。",
+            "source": "GitHub",
+            "stars": "16175",
+            "language": "TypeScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
+            "is_foreign": true
+          },
+          {
+            "title": "huggingface/transformers",
+            "url": "https://github.com/huggingface/transformers",
+            "intro": "AI 模型的通用工具箱，让开发者用同一套代码调用各种文本、图像、语音模型。",
+            "features": [
+              "一套代码即可加载文本、图像、音频等多种模型",
+              "同一份模型定义既能推理也能训练",
+              "新模型发布后能较快跟进支持"
+            ],
+            "guide": "面向会写 Python 的开发者，需要先装 Python 环境，再按 README 安装库并加载模型；普通用户通常通过其他基于它的工具间接使用。",
+            "steps": [
+              "先安装 Python 运行环境",
+              "按 README 安装 Transformers 库",
+              "加载预训练模型进行推理或训练"
+            ],
+            "install": "",
+            "summary": "AI 模型的通用工具箱，让开发者用同一套代码调用各种文本、图像、语音模型。",
+            "source": "GitHub",
+            "stars": "169622",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+            "is_foreign": true
+          },
+          {
+            "title": "AUTOMATIC1111/stable-diffusion-webui",
+            "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+            "intro": "在浏览器里用文字生成图片的 Stable Diffusion 网页界面。",
+            "features": [
+              "输入文字描述即可生成图片",
+              "支持对已有图片局部重绘和扩图",
+              "内置人脸修复和图片放大功能"
+            ],
+            "guide": "需要先装好 Python 和 Git，然后运行一键安装启动脚本，完成后在浏览器打开本地网页使用；对显卡有一定要求。",
+            "steps": [
+              "先安装 Python 和 Git",
+              "运行 README 提供的一键安装启动脚本",
+              "在浏览器打开本地网页开始生成图片"
+            ],
+            "install": "",
+            "summary": "在浏览器里用文字生成图片的 Stable Diffusion 网页界面。",
+            "source": "GitHub",
+            "stars": "165410",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "Stable Diffusion web UI",
+            "is_foreign": true
+          }
+        ],
+        "lead": "从 AI 绘图、模型调用到界面增强，这批项目让普通人也能上手 AI 工具。"
+      }
+    ]
+  }
+}
