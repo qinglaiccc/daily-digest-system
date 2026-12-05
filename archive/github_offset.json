@@ -1,5 +1,5 @@
 {
-  "classic_offset": 14,
+  "classic_offset": 16,
   "classic_cycle": 0,
   "classic_pool": [
     "morluto/rea",
@@ -138,9 +138,6 @@
   ],
   "classic_pool_built": "2026-11-28T23:58:18.877133+00:00",
   "recent_trending": [
-    "Zettlr/Zettlr",
-    "EL4CTEO/fast-anything",
-    "valentderah/totk-pc-recomp",
     "jarun/nnn",
     "ivall/xcl",
     "anhao/ai-pose-gallery-zh",
@@ -177,12 +174,15 @@
     "espanso/espanso",
     "gokayfem/glsl-studies",
     "WhiteBr1ck/agy-powertools",
-    "YishenTu/claudian"
+    "YishenTu/claudian",
+    "DEEIX-AI/cpui",
+    "RMvdesi/obsidian-prism",
+    "Bash-it/bash-it"
   ],
-  "last_run_date": "2026-12-04",
+  "last_run_date": "2026-12-05",
   "last_classic": [
-    "huggingface/transformers",
-    "AUTOMATIC1111/stable-diffusion-webui"
+    "langgenius/dify",
+    "open-webui/open-webui"
   ],
-  "updated_at": "2026-12-04T23:55:37.797772+00:00"
+  "updated_at": "2026-12-05T23:58:13.921486+00:00"
 }

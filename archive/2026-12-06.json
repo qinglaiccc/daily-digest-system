@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T23:58:23.213141+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 215,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-12-06",
+    "digest": "OpenAI与Anthropic联合披露AI发现加密算法漏洞，豆包工作AI同事向飞书企业开放。",
+    "keywords": [
+      "Anthropic",
+      "OpenAI",
+      "豆包工作",
+      "后量子密码学",
+      "Mistral"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "Looped-Qwen4-35B-A3B登HuggingFace热门榜",
+            "summary": "[[Looped-Qwen4-35B-A3B]]登上[[HuggingFace]]热门模型榜，trendingScore 132，获150个likes，下载量为0。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+            "title_original": "sliderforthewin/Looped-Qwen4-35B-A3B 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 132）**新发布**。likes 150，下载 0。标签：safetensors、looped-transformer、recurrent-depth、qwen4、qwen4-moe、sushi。",
+            "is_foreign": true
+          },
+          {
+            "title": "Mistral发布编程智能体Vibe",
+            "summary": "[[Mistral]]推出编程智能体[[Vibe]]，面向大型代码库，在Hacker News获281分、106条评论。",
+            "source": "Hacker News 高分",
+            "url": "https://mistral.ai/products/vibe/",
+            "title_original": "Mistral Vibe: The coding agent for chonky codebases",
+            "excerpt": "Article URL: https://mistral.ai/products/vibe/ \n Comments URL: https://news.ycombinator.com/item?id=50774578 \n Points: 281 \n # Comments: 106",
+            "is_foreign": true
+          },
+          {
+            "title": "YouTube将全AI曲目排除订阅分成",
+            "summary": "[[YouTube]]宣布将“完全由AI生成”的曲目排除在订阅收入分成之外，但未下架或完全取消其变现资格。",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+            "title_original": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+            "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+            "is_foreign": true
+          },
+          {
+            "title": "树莓派5售价涨至发布时三倍",
+            "summary": "受AI驱动的内存短缺影响，16GB版[[Raspberry Pi 5]]售价已超过发布价的3倍，涨价持续一年未缓解。",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+            "title_original": "Why the Raspberry Pi 5 now costs three times its launch price",
+            "excerpt": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
+            "is_foreign": true
+          },
+          {
+            "title": "Canva谈AI时代竞争策略",
+            "summary": "[[Canva]] AI研究负责人介绍其新模型Craft与Brush，分别用于规划生成图像和编辑设计，并谈及评估与MCP。",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/canva/",
+            "title_original": "How Canva Competes in the AI Era: Models, Evals & MCP",
+            "excerpt": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "豆包工作AI同事向飞书企业开放",
+            "summary": "[[豆包工作]]的“AI同事”功能正式开放给所有[[飞书]]企业客户，已有千余家企业试用，AI拥有独立工牌与部门。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/374935",
+            "title_original": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+            "excerpt": "作者｜万户 \n \n 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 \n 这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。 \n 和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立身份。 \n 为什么要费这么…",
+            "is_foreign": false
+          },
+          {
+            "title": "Anthropic与OpenAI联合声明密码学漏洞",
+            "summary": "[[Anthropic]]与[[OpenAI]]联合声明，测试未发布模型时发现互联网加密算法底层漏洞，已报告美国政府并支持加快后量子密码学。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/037/562.htm",
+            "title_original": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学",
+            "excerpt": "IT之家 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时， 分别发现一些用于保护互联网安全的加密算法中存在漏洞 。这些漏洞存在于底层数学算法中，而且这些漏洞一直都存在。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准， 也不会对公众造成直接的威胁 。 Anthropic 和 OpenAI 立即将这些问题报告给了美国政府，此后一直与他们密切合作，并就哪些信息需要公开以及何时公开进行了深入讨论，同时…",
+            "is_foreign": false
+          },
+          {
+            "title": "Claude预训练loss曲线公开",
+            "summary": "[[Anthropic]]公开历代[[Claude]]训练底牌，预训练loss曲线显示所消耗算力远低于外界预期。",
+            "source": "量子位",
+            "url": "https://www.qbitai.com/2026/12/515539.html",
+            "title_original": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+            "excerpt": "Anthropic公开历代Claude训练底牌",
+            "is_foreign": false
+          },
+          {
+            "title": "大模型越强机器人大脑越不值钱",
+            "summary": "[[钛媒体]]文章指出，随着大模型能力增强，[[具身智能]]进入“大脑贬值、身体升值”阶段，机器人本体价值上升。",
+            "source": "钛媒体",
+            "url": "https://www.tmtpost.com/8229539.html",
+            "title_original": "大模型越强，机器人的“大脑”越不值钱",
+            "excerpt": "具身智能进入“大脑贬值，身体升值”的时代",
+            "is_foreign": false
+          },
+          {
+            "title": "OpenAI与Anthropic联手披露密码学弱点",
+            "summary": "[[OpenAI]]与[[Anthropic]]罕见联手声明，AI发现互联网密码学底层弱点，暂不构成威胁，但需提前启用后量子安全方案。",
+            "source": "爱范儿",
+            "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+            "title_original": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+            "excerpt": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": []
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "DEEIX-AI/cpui",
+            "url": "https://github.com/DEEIX-AI/cpui",
+            "intro": "用 Rust 写桌面软件的界面工具箱，不靠显卡也能跑，窗口只占 27MB 内存。",
+            "features": [
+              "不依赖显卡，普通电脑也能流畅运行",
+              "空闲窗口只占 27MB 内存，很省资源",
+              "窗口和输入法等直接用系统自带能力",
+              "改一处只重画那一块，滚动长列表也快"
+            ],
+            "guide": "面向会写 Rust 的开发者，需要先装好 Rust 开发环境，再按文档把示例编译成本地桌面程序运行，不是网页应用。",
+            "steps": [
+              "先安装 Rust 开发环境",
+              "克隆仓库到本地",
+              "参考文档编译并运行 hello 示例"
+            ],
+            "install": "",
+            "summary": "用 Rust 写桌面软件的界面工具箱，不靠显卡也能跑，窗口只占 27MB 内存。",
+            "source": "GitHub",
+            "stars": "1272",
+            "language": "Rust",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Native desktop apps in Rust, rendered on the CPU.",
+            "is_foreign": true
+          },
+          {
+            "title": "RMvdesi/obsidian-prism",
+            "url": "https://github.com/RMvdesi/obsidian-prism",
+            "intro": "给 Google Antigravity 换外观的界面美化套件，带主题、动画和小摆件。",
+            "features": [
+              "四套明暗主题一键切换",
+              "弹簧动画让界面动起来更顺",
+              "可换静态或视频壁纸（测试版）",
+              "带像素小吉祥物和聊天模式（测试版）"
+            ],
+            "guide": "需要先装好 Google Antigravity 桌面端，再按仓库说明把主题装进去；它只是外观套件，不改变原软件功能。",
+            "steps": [
+              "先安装 Google Antigravity 桌面端",
+              "按仓库说明下载并安装主题",
+              "在设置里切换主题和壁纸"
+            ],
+            "install": "",
+            "summary": "给 Google Antigravity 换外观的界面美化套件，带主题、动画和小摆件。",
+            "source": "GitHub",
+            "stars": "4631",
+            "language": "JavaScript",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+            "is_foreign": true
+          },
+          {
+            "title": "Bash-it/bash-it",
+            "url": "https://github.com/Bash-it/bash-it",
+            "intro": "给命令行加自动补全、别名和主题的脚本合集，让敲命令更省事。",
+            "features": [
+              "命令自动补全，少打很多字",
+              "内置大量常用命令别名",
+              "可换命令行主题和提示符",
+              "把零散脚本统一管理起来"
+            ],
+            "guide": "需要先有 Bash 命令行环境，把仓库克隆到本地后按安装说明接入配置即可，适合经常用命令行的用户。",
+            "steps": [
+              "克隆仓库到本地任意目录",
+              "按安装说明运行安装脚本",
+              "重启终端让配置生效"
+            ],
+            "install": "",
+            "summary": "给命令行加自动补全、别名和主题的脚本合集，让敲命令更省事。",
+            "source": "GitHub",
+            "stars": "15314",
+            "language": "Shell",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "A community Bash framework.",
+            "is_foreign": true
+          },
+          {
+            "title": "langgenius/dify",
+            "url": "https://github.com/langgenius/dify",
+            "intro": "搭 AI 应用的可视化平台，拖拖拽拽就能把大模型接进业务流程。",
+            "features": [
+              "可视化编排 AI 工作流",
+              "接入多种大模型统一管理",
+              "支持知识库检索增强回答",
+              "自带运行监控和日志"
+            ],
+            "guide": "推荐用 Docker 部署，机器至少 2 核 CPU、4GB 内存，装好 Docker Compose 后按命令启动，浏览器打开即可用。",
+            "steps": [
+              "先安装 Docker 和 Docker Compose",
+              "进入 docker 目录并复制环境配置",
+              "生成密钥并填入配置文件",
+              "运行 docker compose up -d 启动"
+            ],
+            "install": "docker compose up -d",
+            "summary": "搭 AI 应用的可视化平台，拖拖拽拽就能把大模型接进业务流程。",
+            "source": "GitHub",
+            "stars": "162476",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+            "is_foreign": true
+          },
+          {
+            "title": "open-webui/open-webui",
+            "url": "https://github.com/open-webui/open-webui",
+            "intro": "自己搭一个类似 ChatGPT 的网页界面，接本地或云端模型都能用。",
+            "features": [
+              "网页聊天界面，可完全离线使用",
+              "支持 Ollama 本地模型和 OpenAI 接口",
+              "可添加智能体扩展能力",
+              "一条 Docker 命令即可启动"
+            ],
+            "guide": "需要先装 Docker（或 Python 3.12），用一条命令启动后浏览器打开本地地址就能用，模型可接本地 Ollama 或云端接口。",
+            "steps": [
+              "先安装 Docker",
+              "运行 docker run 命令启动服务",
+              "浏览器打开 http://localhost:3000"
+            ],
+            "install": "docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main",
+            "summary": "自己搭一个类似 ChatGPT 的网页界面，接本地或云端模型都能用。",
+            "source": "GitHub",
+            "stars": "160318",
+            "language": "Svelte",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+            "is_foreign": true
+          }
+        ],
+        "lead": "从界面框架到 AI 工作台，帮人更快搭出能用的工具"
+      }
+    ]
+  }
+}
