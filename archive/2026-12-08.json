@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T23:56:08.907943+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 285,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-12-08",
+    "digest": "英伟达与北京监管秘密协议助中国AI实验室追赶；MiniMax M4刷新开源模型纪录；英伟达微软OpenAI联手连接AI智能体。",
+    "keywords": [
+      "英伟达",
+      "MiniMax",
+      "OpenAI",
+      "Cohere",
+      "具身智能"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "英伟达与北京监管秘密协议助中国AI追赶",
+            "summary": "[[DeepSeek]]称2024年使用受[[英伟达]]与中国政府秘密协议约束的技术训练前沿大模型。",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+            "title_original": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+            "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+            "is_foreign": true
+          },
+          {
+            "title": "Cohere发布Transcribe 2开源语音识别模型",
+            "summary": "[[Cohere]]发布Transcribe 2系列语音识别模型，含完整版与nano版，均采用Apache 2.0许可。",
+            "source": "Hacker News",
+            "url": "https://cohere.com/blog/transcribe-2",
+            "title_original": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+            "excerpt": "Article URL: https://cohere.com/blog/transcribe-2 \n Comments URL: https://news.ycombinator.com/item?id=50799662 \n Points: 194 \n # Comments: 71",
+            "is_foreign": true
+          },
+          {
+            "title": "开发者用Claude构建Transcribe 2实时转录应用",
+            "summary": "Simon Willison用[[Claude]] Opus 5.5构建Web应用，将[[Cohere]] Transcribe 2升级为实时转录。",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+            "title_original": "A web app for running live transcription through Cohere Transcribe 2",
+            "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. \n The new models score well…",
+            "is_foreign": true
+          },
+          {
+            "title": "Qwen4-35B-A3B-GGUF登HuggingFace热门榜",
+            "summary": "[[unsloth]]发布的[[Qwen4]]-35B-A3B-GGUF登上HuggingFace热门模型榜，下载量超1443万。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+            "title_original": "unsloth/Qwen4-35B-A3B-GGUF 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 2084）类型 image-text-to-text。likes 2453，下载 14430809。标签：gguf、unsloth、qwen、qwen4_moe、image-text-to-text、base_model:Qwen/Qwen4-35B-A3B。",
+            "is_foreign": true
+          },
+          {
+            "title": "英伟达微软OpenAI联手连接AI智能体",
+            "summary": "[[英伟达]]、[[微软]]、[[OpenAI]]与Notion等承诺采用“互操作上下文”标准，实现智能体跨平台共享技能与插件。",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+            "title_original": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+            "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and inst…",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "MiniMax M4以2.7T参数刷新开源模型纪录",
+            "summary": "[[MiniMax]]发布2.7T参数M4模型，不依赖高性能HBM，刷新开源模型纪录。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/375030",
+            "title_original": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+            "excerpt": "作者｜Cynthia \n 编辑｜郑玄 \n \n 就在前不久，我们编辑部拿到了 MiniMax 一款 内部代号 M78 的模型测试名额。 \n 几轮实测下来，我们一致认为，至少在前端、视觉编程等方向，这款模型有很大概率冲击国模 SOTA，甚至和 GPT 6.2 Astra、Claude fable5.2 坐一桌。 \n 但对比到一半，大家突然发现，好像有一点点不对。 \n M78 是什么？是传说中的光之国，是距离地球 300 万光年，猎户座最明亮的弥漫反射星云，还是「光之国」奥特曼的老家。至于奥特曼在如今的大模型圈子里还有什么别的意思，不必多说。 \n 而关于 M78 的真实身份，相信到了今天大家也猜到了，正是 MiniMax 在外网直接炸场…",
+            "is_foreign": false
+          },
+          {
+            "title": "国产大模型应对海外反蒸馏与算力收紧",
+            "summary": "[[Anthropic]]与[[OpenAI]]收紧反蒸馏政策，[[英伟达]]加强芯片合规审查，国产大模型团队面临成本与算力压力。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/375027",
+            "title_original": "国产大模型，出了一口恶气",
+            "excerpt": "作者｜宇航猿 \n 编辑｜靖宇 \n \n 刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。 \n 一头是海外巨头收紧了反蒸馏防线。10 月中旬，Anthropic 升级防护，声称把平台上疑似外部提取的推理数据压低了九成以上；到了 11 月 20 日，OpenAI 新版使用政策正式生效，明令禁止用它的模型输出去训练竞品、搭建强化学习环境或提供评分反馈。很快，外媒就传出国内部分团队研发成本抬升、被迫寻找替代方案的消息。 \n 另一头，外部算力供应的口子也在迅速收紧。11 月起，海外云端租卡通道面临更严审核。进入 12 月第一周，英伟达 CEO 黄仁勋在 1 日和 3 日连赴两场美国国会听证会，公开承诺升级供应链合规审查与芯片位置核验…",
+            "is_foreign": false
+          },
+          {
+            "title": "英伟达携150余项AI成果亮相NeurIPS",
+            "summary": "[[英伟达]]在NeurIPS 2026发布多项开放模型与研究工具，覆盖智能体、机器人、自动驾驶和气候模拟。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/038/313.htm",
+            "title_original": "斩获全球顶会最佳论文：英伟达携 150+ 项 AI 成果惊艳亮相，医疗、气候、机器人全面开花",
+            "excerpt": "IT之家 12 月 8 日消息，当地时间 12 月 7~12 日在澳大利亚悉尼举办的 NeurIPS 2026 活动中，英伟达（NVIDIA）集中发布多项开放模型与研究工具，覆盖智能体、机器人、自动驾驶和气候模拟等领域，从而帮助研究人员更快、更安全地推进人工智能（AI）落地。 IT之家注：NeurIPS（Conference on Neural Information Processing Systems，神经信息处理系统大会）是全球人工智能与机器学习领域最顶级的年度学术会议之一， 通常与 ICLR、ICML 并称机器学习三大顶会。 它由非营利组织 Neural Information Processing Systems Fou…",
+            "is_foreign": false
+          },
+          {
+            "title": "开源多Agent调度平台Milletcode实践",
+            "summary": "开源多Agent调度平台[[Milletcode]]将AI编程智能体集成至统一工作台，分享实践方案。",
+            "source": "InfoQ 中文",
+            "url": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article",
+            "title_original": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+            "excerpt": "点击查看原文>",
+            "is_foreign": false
+          },
+          {
+            "title": "合成数据是具身智能的预制菜而非满汉全席",
+            "summary": "2026年超千亿资本涌入世界模型与合成数据，分析认为合成数据定范围、真机数据定精度。",
+            "source": "钛媒体",
+            "url": "https://www.tmtpost.com/8231374.html",
+            "title_original": "合成数据：具身智能的\"预制菜\"，不是\"满汉全席\"",
+            "excerpt": "2026年超千亿资本涌入世界模型与合成数据，叙事是\"真机太贵，仿真将取代它\"。本文拆六派玩家、用四十年理论史证明：合成数据能定范围，真机数据定精度。所有热闹都在把\"瞎摸\"变成\"定向摸\"，但定向摸到最后一步，还是得真机自己伸手。",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": []
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "wrong-nebula/sculta",
+            "url": "https://github.com/wrong-nebula/sculta",
+            "intro": "给 AI 助手用的轻量 3D 建模小工具，不用装几百 MB 的 Blender 也能建模型。",
+            "features": [
+              "用简单文字指令让 AI 生成和修改 3D 模型",
+              "自带预览渲染，不用显卡也能出图",
+              "体积只有约 1.7 MB，启动快、占内存少",
+              "支持导出常见 3D 文件格式"
+            ],
+            "guide": "面向开发者：需先装 Rust 工具链，从源码编译出命令行程序后，用文字指令驱动建模；也可作为 MCP 服务接入 AI 助手。",
+            "steps": [
+              "先安装 Rust 工具链",
+              "从仓库源码编译出命令行程序",
+              "用文字指令描述要建的模型"
+            ],
+            "install": "",
+            "summary": "给 AI 助手用的轻量 3D 建模小工具，不用装几百 MB 的 Blender 也能建模型。",
+            "source": "GitHub",
+            "stars": "12687",
+            "language": "Rust",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+            "is_foreign": true
+          },
+          {
+            "title": "microsoft/FreeHand",
+            "url": "https://github.com/microsoft/FreeHand",
+            "intro": "微软出的命令行 AI 助手框架，把决定权交给模型，让它自己动手干活。",
+            "features": [
+              "只给模型一个终端工具，让它自己决定怎么做",
+              "模型自己管理对话上下文，省 token 省钱",
+              "实时显示上下文用量、花费和耗时",
+              "支持接入多种主流大模型"
+            ],
+            "guide": "需 Python 环境，用 pip 安装后配置模型接口即可在终端使用；仅支持 macOS 和 Linux，且没有沙箱，别拿它跑不信任的代码。",
+            "steps": [
+              "准备 Python 环境",
+              "用 pip 安装 freehand-ai",
+              "配置所使用大模型的接口密钥",
+              "在终端启动并输入任务"
+            ],
+            "install": "pip install freehand-ai",
+            "summary": "微软出的命令行 AI 助手框架，把决定权交给模型，让它自己动手干活。",
+            "source": "GitHub",
+            "stars": "5869",
+            "language": "Python",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold fronti…",
+            "is_foreign": true
+          },
+          {
+            "title": "jarun/nnn",
+            "url": "https://github.com/jarun/nnn",
+            "intro": "在终端里用的文件管理器，体积小、启动快，不用鼠标也能高效整理文件。",
+            "features": [
+              "在命令行里浏览、移动和整理文件",
+              "批量重命名文件",
+              "查看磁盘占用情况",
+              "装插件可预览文件、挂载磁盘"
+            ],
+            "guide": "需先安装编译工具，从源码编译或通过系统包管理器安装，然后在终端输入 nnn 启动；适合习惯命令行的用户。",
+            "steps": [
+              "安装 C 编译工具链",
+              "从源码编译或包管理器安装",
+              "在终端输入 nnn 启动"
+            ],
+            "install": "",
+            "summary": "在终端里用的文件管理器，体积小、启动快，不用鼠标也能高效整理文件。",
+            "source": "GitHub",
+            "stars": "22167",
+            "language": "C",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "n³ The unorthodox terminal file manager",
+            "is_foreign": true
+          },
+          {
+            "title": "github/spec-kit",
+            "url": "https://github.com/github/spec-kit",
+            "intro": "GitHub 出的工具包，帮你在写代码前先和 AI 把需求写成规范文档。",
+            "features": [
+              "提供现成流程模板，让 AI 按规范开发功能",
+              "可诊断并修复出问题的代码",
+              "评估一个想法值不值得投入",
+              "支持接入不同 AI 编程助手"
+            ],
+            "guide": "需 Python 环境，用 pip 安装后按文档初始化项目，再让 AI 编程助手按流程执行；具体命令以官方文档为准。",
+            "steps": [
+              "准备 Python 环境",
+              "用 pip 安装 spec-kit",
+              "在项目里初始化并选择流程"
+            ],
+            "install": "",
+            "summary": "GitHub 出的工具包，帮你在写代码前先和 AI 把需求写成规范文档。",
+            "source": "GitHub",
+            "stars": "154371",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "💫 Toolkit to help you get started with SDD or any other process!",
+            "is_foreign": true
+          },
+          {
+            "title": "langchain-ai/langchain",
+            "url": "https://github.com/langchain-ai/langchain",
+            "intro": "搭 AI 应用和智能助手的开发框架，把大模型和各种工具串起来用。",
+            "features": [
+              "把大模型和外部工具、数据连接起来",
+              "提供现成组件，减少重复写代码",
+              "配套工具可调试和部署 AI 应用",
+              "支持多种主流大模型"
+            ],
+            "guide": "需 Python 环境，用 uv 安装后写几行代码即可调用模型；要调用在线模型需先申请对应平台的 API Key。",
+            "steps": [
+              "准备 Python 环境",
+              "运行 uv add langchain 安装",
+              "申请所使用模型的 API Key",
+              "写代码调用模型"
+            ],
+            "install": "uv add langchain",
+            "summary": "搭 AI 应用和智能助手的开发框架，把大模型和各种工具串起来用。",
+            "source": "GitHub",
+            "stars": "150490",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "The agent engineering platform.",
+            "is_foreign": true
+          }
+        ],
+        "lead": "让 AI 更省力地做 3D 建模、写代码、管文件与搭应用"
+      }
+    ]
+  }
+}
