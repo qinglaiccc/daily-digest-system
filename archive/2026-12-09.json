@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T23:55:54.232198+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 306,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-12-09",
+    "digest": "Anthropic限制Claude密码学研究，纽约时报起诉SpaceX，特斯拉与SpaceX合并终止",
+    "keywords": [
+      "Anthropic",
+      "Claude",
+      "SpaceX",
+      "特斯拉",
+      "AI购物"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "Nori推出AI代理管理家庭日常",
+            "summary": "[[Nori]]推出AI代理SuperNori，可规划餐食、订购杂货、拨打电话及整理家庭文件。",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+            "title_original": "Nori launches an AI agent to help families manage their everyday lives",
+            "excerpt": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+            "is_foreign": true
+          },
+          {
+            "title": "Majorana-1登上HuggingFace热门榜",
+            "summary": "[[SyzygyResearch]]的[[Majorana-1]]登上[[HuggingFace]]热门模型榜，trendingScore 84，likes 112，下载236。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/SyzygyResearch/Majorana-1",
+            "title_original": "SyzygyResearch/Majorana-1 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 84）**新发布**。类型 image-text-to-text。likes 112，下载 236。标签：vllm、inkling2_loop、inkling、mixture-of-experts、quantization、image-text-to-text。",
+            "is_foreign": true
+          },
+          {
+            "title": "Anthropic禁止Claude破解密码学",
+            "summary": "[[Anthropic]]更新使用政策，禁止[[Claude]]开发破解广泛使用密码学的新方法。",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+            "title_original": "Anthropic bans using Claude to break widely used cryptography",
+            "excerpt": "The new rules follow a joint statement urging the adoption of post-quantum cryptography.",
+            "is_foreign": true
+          },
+          {
+            "title": "Anthropic限制Claude密码学研究",
+            "summary": "[[Anthropic]]阻止[[Claude]]从事可能破解加密的网络安全研究，并更新使用政策。",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+            "title_original": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+            "excerpt": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent use…",
+            "is_foreign": true
+          },
+          {
+            "title": "纽约时报起诉SpaceX阻止Grok盗新闻",
+            "summary": "[[纽约时报]]起诉[[SpaceX]]，要求停止[[Grok]]实时窃取新闻并销毁相关训练模型。",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+            "title_original": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+            "excerpt": "NYT wants all Grok models trained on its articles destroyed.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "16部门部署服务业促就业行动",
+            "summary": "16部门印发通知部署服务业发展促就业行动；[[阿里]]发布视频大模型[[HappyWan]]；[[蚂蚁]]整合灵光阿宝加码个人智能体。",
+            "source": "钛媒体",
+            "url": "https://www.tmtpost.com/8233510.html",
+            "title_original": "【钛晨报】16部门印发通知，部署开展服务业发展促就业行动；马斯克：SpaceX有望在2028年载人登月，未来五至六年内星舰将登陆火星；东山精密：拟51亿元投建总部及光电集群项目",
+            "excerpt": "字节跳动组织调整，打造以产品技术驱动的职能型组织；阿里发布新一代视频大模型HappyWan；蚂蚁整合灵光阿宝，加码个人智能体；Anthropic和OpenAI被曝发现椭圆曲线密码学漏洞；雀巢公司疑似遭网络攻击和勒索；英伟达股东就黄仁勋复职起诉董事会；工信部：要加快建设全球领先的信息基础设施体系，推进卫星互联网与地面网络等深度融合；消费品国家标准升级方案发布，以标准提振消费；五部门：科学布局加工产能，坚决遏制盲目新增产能；年内新备案超1.35万只私募产品，平方和、鸣石、明汯数量居前；49.8万亿元！今年前11个月中国货物贸易进出口同比增长20.8%；乘联分会：2026年1-10月中国新能源乘用车占世界新能源车63.7%",
+            "is_foreign": false
+          },
+          {
+            "title": "AMD高管谈云端AI算力非唯一答案",
+            "summary": "[[AMD]]高管蒂库称云端AI算力非唯一答案，本地可分担四成Token，本地跑大模型不只拼带宽。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/038/899.htm",
+            "title_original": "IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽",
+            "excerpt": "IT之家 12 月 8 日现场消息，AMD 客户端业务高级副总裁兼总经理 Rahul Tikoo（拉胡尔 · 蒂库）12 月 3 日在北京接受IT之家等媒体采访，谈到 AI 算力端云协同相关话题。 拉胡尔 · 蒂库表示，进入到智能体 AI 时代，我们可以看到不管是算力还是词元的消耗量都有巨大的提升。第一阶段更多看到的是基于云端的解决方案，比如说 Claude Code 或者 Cursor，去云端调用算力，现在也有越来越多的案例， 可以看到（单个）Token 的成本是在下降，但是整体的消耗量是在大幅的攀升 ，所以对于公司如果要去购买 Token 的话，它的成本是会比较大幅的上升。 “所以现在很多公司，在他的盈亏平衡表里已经把词元的成…",
+            "is_foreign": false
+          },
+          {
+            "title": "Hugging Face推出Harness适配器",
+            "summary": "[[Hugging Face]]推出Harness适配器，用于将开源模型优化为适用于代理运行时的专用模型。",
+            "source": "InfoQ 中文",
+            "url": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article",
+            "title_original": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+            "excerpt": "点击查看原文>",
+            "is_foreign": false
+          },
+          {
+            "title": "OmAI发布VLX-Decide决策模型",
+            "summary": "[[OmAI]]联汇发布端侧原生多模态模型[[VLX-Decide]]，构建完整端侧通用大脑底座。",
+            "source": "量子位",
+            "url": "https://www.qbitai.com/2026/12/515914.html",
+            "title_original": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+            "excerpt": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+            "is_foreign": false
+          },
+          {
+            "title": "SpaceX特斯拉合并终止股价下跌",
+            "summary": "[[SpaceX]]与[[特斯拉]]终止合并评估，盘前跌超10%；[[英伟达]]、[[微软]]、[[OpenAI]]建智能体互通联盟。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/375031",
+            "title_original": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+            "excerpt": "特斯拉与 SpaceX 终止合并评估，盘前跌超 10% \n SpaceX 在提交给美国证券交易委员会的文件中披露，董事会特别委员会此前曾评估与特斯拉合并的可能性，但双方未能就交易价格及其他条款达成一致，决定终止合并方案评估，并解散特别委员会。SpaceX 表示，未来将继续执行独立运营的战略与使命。 \n 此前，马斯克于 10 月 20 日确认双方董事会已成立独立特别委员会，探讨潜在合并事宜。按当时收盘价计算，SpaceX 与特斯拉合计估值约 3.5 万亿美元，若交易达成，将成为史上规模最大的并购交易之一。（来源：IT 之家） \n \n 蓝色起源首次引入外部资本，英伟达、OpenAI 等入局，估值达 1400 亿美元 \n 12 月 7…",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": [
+          {
+            "title": "Z世代千禧一代转向AI购物减压",
+            "summary": "约40%的Z世代和千禧一代愿意让AI处理全部礼物购买，以减轻节日购物压力。",
+            "source": "Retail Dive",
+            "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
+            "title_original": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+            "excerpt": "Around 40% of both generations are willing to let the technology handle all of their gift buying to avoid the stress of the seasonal gift hunt.",
+            "is_foreign": true
+          },
+          {
+            "title": "品牌总结黑五网一销售经验",
+            "summary": "[[Away]]、[[Brunt]]、[[Thirdlove]]等品牌称限量版、独家产品和个性化推动黑五网一销售。",
+            "source": "Modern Retail",
+            "url": "https://www.modernretail.co/marketing/brands-briefing-the-biggest-bfcm-takeaways-from-away-brunt-thirdlove-and-more/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+            "title_original": "Brands Briefing: The biggest BFCM takeaways from Away, Brunt, Thirdlove and more",
+            "excerpt": "Retail brands are crediting limited editions, exclusive products and personalization with helping power blockbuster Black Friday and Cyber Monday sales.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "HKUDS/Game-Anything",
+            "url": "https://github.com/HKUDS/Game-Anything",
+            "intro": "把你想学的知识变成能动手玩的互动小游戏，边玩边学。",
+            "features": [
+              "把知识点做成可操作的游戏场景",
+              "每个选择立刻看到结果反馈",
+              "可反复重玩、换策略再试",
+              "覆盖算法、乐理、法律等多领域"
+            ],
+            "guide": "README 只介绍了理念和示例，没有给出安装或启动命令；想体验可先访问其官网 agx.cool 了解。",
+            "steps": [
+              "访问官网 agx.cool 了解平台"
+            ],
+            "install": "",
+            "summary": "把你想学的知识变成能动手玩的互动小游戏，边玩边学。",
+            "source": "GitHub",
+            "stars": "3553",
+            "language": "JavaScript",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Game-Anything: Play Games. Learn Anything",
+            "is_foreign": true
+          },
+          {
+            "title": "Koimsurai/Arke",
+            "url": "https://github.com/Koimsurai/Arke",
+            "intro": "Windows 上的文件管理器，打开大文件夹也不卡顿。",
+            "features": [
+              "打开十万个文件的文件夹也不卡",
+              "本地磁盘文件名秒级搜索",
+              "删除两万个文件约 0.2 秒",
+              "无账号、无广告、无数据上报"
+            ],
+            "guide": "只支持 Windows，从 GitHub Releases 下载安装包或免安装版 exe 直接运行，也可用 Scoop 安装，无需管理员权限。",
+            "steps": [
+              "打开 GitHub Releases 页面",
+              "下载 arke-setup.exe 安装包",
+              "或下载 arke.exe 免安装直接运行",
+              "也可通过 Scoop 安装"
+            ],
+            "install": "",
+            "summary": "Windows 上的文件管理器，打开大文件夹也不卡顿。",
+            "source": "GitHub",
+            "stars": "5844",
+            "language": "Rust",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+            "is_foreign": true
+          },
+          {
+            "title": "Zettlr/Zettlr",
+            "url": "https://github.com/Zettlr/Zettlr",
+            "intro": "面向写作者和学生的写作与出版工具，写完能直接导出成论文格式。",
+            "features": [
+              "笔记默认留在本地，注重隐私",
+              "对接 Zotero 等文献管理工具做引用",
+              "支持 LaTeX 和 Word 模板排版",
+              "可导出多种发布格式"
+            ],
+            "guide": "提供 Windows、macOS、Linux 桌面安装包，从官网下载安装即可；想自己编译源码则需先装 Node 环境。",
+            "steps": [
+              "访问官网下载对应系统安装包",
+              "安装后打开即可开始写作"
+            ],
+            "install": "",
+            "summary": "面向写作者和学生的写作与出版工具，写完能直接导出成论文格式。",
+            "source": "GitHub",
+            "stars": "14003",
+            "language": "TypeScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "Your One-Stop Publication Workbench",
+            "is_foreign": true
+          },
+          {
+            "title": "Comfy-Org/ComfyUI",
+            "url": "https://github.com/Comfy-Org/ComfyUI",
+            "intro": "在自己电脑上跑 AI 生成图片、视频的图形工具，用连线搭流程。",
+            "features": [
+              "拖拽节点搭出生成流程，不用写代码",
+              "支持图片、视频、音频、3D 生成",
+              "低配显卡也能跑较大模型",
+              "可接入部分闭源模型服务"
+            ],
+            "guide": "有 Windows、Linux、macOS 桌面版和便携版，也可用云端；本地跑需要 Python 环境和一定显存的显卡。",
+            "steps": [
+              "准备 Python 环境和支持的显卡",
+              "下载桌面版或便携版安装包",
+              "启动后拖拽节点搭建生成流程"
+            ],
+            "install": "",
+            "summary": "在自己电脑上跑 AI 生成图片、视频的图形工具，用连线搭流程。",
+            "source": "GitHub",
+            "stars": "150530",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+            "is_foreign": true
+          },
+          {
+            "title": "x1xhlol/system-prompts-and-models-of-ai-tools",
+            "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+            "intro": "收集 Cursor、Devin 等各类 AI 工具内部提示词的资料仓库。",
+            "features": [
+              "汇总多款 AI 编程工具的提示词",
+              "覆盖 Cursor、Devin、Manus 等",
+              "提醒创业者注意提示词泄露风险"
+            ],
+            "guide": "纯资料仓库，直接在 GitHub 网页上浏览即可，无需安装任何东西。",
+            "steps": [
+              "打开仓库网页浏览内容"
+            ],
+            "install": "",
+            "summary": "收集 Cursor、Devin 等各类 AI 工具内部提示词的资料仓库。",
+            "source": "GitHub",
+            "stars": "145102",
+            "language": "",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.d…",
+            "is_foreign": true
+          }
+        ],
+        "lead": "今天这批项目覆盖学习游戏化、文件管理、写作出版、AI 绘图和提示词资料收集。"
+      }
+    ]
+  }
+}

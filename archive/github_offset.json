@@ -1,5 +1,5 @@
 {
-  "classic_offset": 20,
+  "classic_offset": 22,
   "classic_cycle": 0,
   "classic_pool": [
     "morluto/rea",
@@ -138,9 +138,6 @@
   ],
   "classic_pool_built": "2026-11-28T23:58:18.877133+00:00",
   "recent_trending": [
-    "rowboatlabs/rowboat",
-    "R0Y00/Xbox2Windows",
-    "JuneYaooo/rea-video",
     "omnivore-app/omnivore",
     "os6/nospeaker",
     "anefzaoui/misterdownloadmanager",
@@ -177,12 +174,15 @@
     "streetwriters/notesnook",
     "wrong-nebula/sculta",
     "microsoft/FreeHand",
-    "jarun/nnn"
+    "jarun/nnn",
+    "HKUDS/Game-Anything",
+    "Koimsurai/Arke",
+    "Zettlr/Zettlr"
   ],
-  "last_run_date": "2026-12-07",
+  "last_run_date": "2026-12-08",
   "last_classic": [
-    "github/spec-kit",
-    "langchain-ai/langchain"
+    "Comfy-Org/ComfyUI",
+    "x1xhlol/system-prompts-and-models-of-ai-tools"
   ],
-  "updated_at": "2026-12-07T23:55:58.418789+00:00"
+  "updated_at": "2026-12-08T23:55:43.669263+00:00"
 }
