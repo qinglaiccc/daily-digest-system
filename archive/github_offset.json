@@ -1,5 +1,5 @@
 {
-  "classic_offset": 24,
+  "classic_offset": 26,
   "classic_cycle": 0,
   "classic_pool": [
     "morluto/rea",
@@ -138,9 +138,6 @@
   ],
   "classic_pool_built": "2026-11-28T23:58:18.877133+00:00",
   "recent_trending": [
-    "Wox-launcher/Wox",
-    "trustno1-coder/VIctory-NVIDIA",
-    "ersinkoc/phonebox",
     "lissy93/dashy",
     "nexu-io/opengame",
     "wangzan101/Mika",
@@ -177,12 +174,15 @@
     "Zettlr/Zettlr",
     "atomsprout/vphone-windows",
     "DeadInternetStudios/100x-engineer-skill",
-    "rowboatlabs/rowboat"
+    "rowboatlabs/rowboat",
+    "tiann/iDroid",
+    "krisgfx9/Wireless-Device-Battery-Monitor",
+    "omnivore-app/omnivore"
   ],
   "last_run_date": "2026-12-10",
   "last_classic": [
-    "excalidraw/excalidraw",
-    "shadcn-ui/ui"
+    "JuliusBrussee/caveman",
+    "thedotmack/claude-mem"
   ],
-  "updated_at": "2026-12-10T00:01:10.084475+00:00"
+  "updated_at": "2026-12-10T23:55:40.735698+00:00"
 }

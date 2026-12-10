@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-10T23:55:53.372284+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 300,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-12-11",
+    "digest": "Adobe接入Meta的Muse代理，Kimi将发Flash模型，Best Buy以体验业态引流。",
+    "keywords": [
+      "Adobe",
+      "Meta",
+      "Kimi",
+      "DuckDB",
+      "BestBuy"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "Adobe宣布接入Meta的Muse AI代理",
+            "summary": "[[Adobe]]宣布与[[Meta]]的[[Muse]] AI代理集成，用户可在AI工作流中调用Photoshop等工具。",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
+            "title_original": "Adobe announces integration with Meta's Muse AI agent",
+            "excerpt": "It's the latest place you can integrate Photoshop and the like into your AI workflows.",
+            "is_foreign": true
+          },
+          {
+            "title": "Instinct将AI代理接入Google Messages",
+            "summary": "[[Instinct]]通过[[Google]]合作将AI助手接入[[RCS]]，用户无需下载新应用即可在Google Messages中交互。",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+            "title_original": "Instinct brings its AI agent to Google Messages with RCS support",
+            "excerpt": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+            "is_foreign": true
+          },
+          {
+            "title": "HomeView首次大更新支持第三方AI助手",
+            "summary": "[[Apple]]为[[HomeView]]推送27.3版软件，用户可语音调用[[ChatGPT]]、Gemini和Claude等第三方AI助手。",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+            "title_original": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+            "excerpt": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based c…",
+            "is_foreign": true
+          },
+          {
+            "title": "ZAYA1.5-8B-Diffusion发布",
+            "summary": "[[Zyphra]]发布[[ZAYA1.5-8B-Diffusion]]模型，SWE-bench Verified得分61.1%，解码速度提升2.1倍。",
+            "source": "Hacker News",
+            "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+            "title_original": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+            "excerpt": "Article URL: https://www.zyphra.com/our-work/zaya1.5-8b-diffusion \n Comments URL: https://news.ycombinator.com/item?id=50843159 \n Points: 60 \n # Comments: 10",
+            "is_foreign": true
+          },
+          {
+            "title": "Datasette插件支持本地运行Qwen等模型",
+            "summary": "[[Simon Willison]]发布[[datasette-llama-server]]插件，可在[[Datasette]]内运行Qwen等本地模型分析数据并构建应用。",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+            "title_original": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+            "excerpt": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) \n datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . \n In this video I demonstrate t…",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "Kimi近期将发布首款Flash模型",
+            "summary": "[[月之暗面]]旗下[[Kimi]]近期将发布首款[[Flash]]模型，已有体验版，可用国产芯片推理。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/040/134.htm",
+            "title_original": "消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理",
+            "excerpt": "IT之家 12 月 10 日消息，据晚点 LatePost 今日报道，根据多个独立信源消息，月之暗面（Kimi）近期将发布 首款 Flash 模型 ，目前已有体验版。这款 Flash 模型将能用国产芯片推理。 Flash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低。目前，除了 5520 亿总参数的 DeepSeek V4.1 Flash，其他主流 Flash 模型的参数规模多在 2000-4000 亿之间。 一位了解研发情况的人士透露，实际上，Kimi K3、K3.1 Pro 在中端芯片上的运行效率也低，推理主要靠高端芯片。K3 发布三天后，Kimi 发布公告称用户请求量接近现有算力集群的承载上限，并一度暂停新用…",
+            "is_foreign": false
+          },
+          {
+            "title": "亚马逊押注DuckDB重构Agent云基础设施",
+            "summary": "[[AWS]]在re:Invent上强调[[DuckDB]]重要性，希望开发者和AI Agent用同一查询语言调动其数据分析服务。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/375231",
+            "title_original": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
+            "excerpt": "今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。 在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman 一再强调 DuckDB 的重要性：「未来，AWS 希望开发者和 AI Agent 用同一套 DuckDB 查询语言，就能把亚马逊旗下各种数据分析服务都调动起来。」 「为 Agent 重构云基础设施」，是贯穿今年大会的主线。芯片决定了大模型跑得多快，但一个 Agent 能不能真替人干活，还得看它能不能从企业自己的数据库里找到答案。老板随…",
+            "is_foreign": false
+          },
+          {
+            "title": "国产触觉灵巧操作模型全栈开源",
+            "summary": "国产触觉灵巧操作模型全栈开源，在四大榜单登顶，触觉训练数据量增长近10倍。",
+            "source": "量子位",
+            "url": "https://www.qbitai.com/2026/12/516393.html",
+            "title_original": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+            "excerpt": "触觉训练数据暴涨近10倍",
+            "is_foreign": false
+          },
+          {
+            "title": "钛晨报：中央经济工作会议部署等",
+            "summary": "中央经济工作会议部署增收消费；[[DeepSeek]]计划明年2月初前提交IPO文件；[[百度]]拟派发约1.5亿美元首次现金分红。",
+            "source": "钛媒体",
+            "url": "https://www.tmtpost.com/8236461.html",
+            "title_original": "【钛晨报】事关增收、消费！中央经济工作会议重磅部署，释放九大信号；DeepSeek计划明年2月初前提交IPO文件；百度宣布上市以来首次现金分红，拟派发约1.5亿美元",
+            "excerpt": "玛莎拉蒂官宣与尊界合作；芯片元器件迎来新一轮涨价；小米18起售价5499元起；迅策决定启动深交所上市计划；OPPO将推出独立相机；世界黄金协会：2027年金价上行潜力大于下行风险；美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本，商务部回应。",
+            "is_foreign": false
+          },
+          {
+            "title": "LobsterAI 3.0基于DSH亮相",
+            "summary": "[[LobsterAI]] 3.0成为国内首个基于[[DSH]]的AI办公产品，运行速度提升64%，Token消耗降低21.8%，App已全量上线。",
+            "source": "199IT",
+            "url": "http://www.199it.com/archives/1868591.html",
+            "title_original": "从 OpenClaw 到 DSH：国内首个基于 DSH 的 AI 办公产品 LobsterAI 3.0 亮相",
+            "excerpt": "由此，LobsterAI成为国内首个基于DSH的AI办公产品，实现了运行速度提升64%、任务交付率提升10.7%、任务Token消耗降低21.8%的重大升级。更令人惊喜的是，LobsterAI APP 正式发布，iOS端、Android端现已全量上线，用户可在手机上向电脑“远程派活”。",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": [
+          {
+            "title": "Best Buy以体验业态吸引客流",
+            "summary": "[[Best Buy]]在部分门店推出收藏品体验、[[Google Gemini]]互动和音乐商店三类新体验业态。",
+            "source": "Modern Retail",
+            "url": "https://www.modernretail.co/operations/best-buy-wants-to-lure-you-in-with-experiences/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+            "title_original": "Best Buy wants to lure you in with experiences",
+            "excerpt": "Best Buy announced Tuesday three new types of experiences in select stores: a collectibles experience called WeTheHobby featuring trading cards, opportunities to interact with Google Gemini, and The Music Shop with vinyl and other physical media.",
+            "is_foreign": true
+          },
+          {
+            "title": "Meta Lab在Mall of America开设体验店",
+            "summary": "[[Meta]]在[[Mall of America]]开设Meta Lab精品亭，展示全系AI眼镜，扩展零售布局。",
+            "source": "Retail Dive",
+            "url": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/",
+            "title_original": "Meta Lab opens Mall of America experience",
+            "excerpt": "The boutique kiosk features Meta’s full lineup of AI glasses, and adds to the tech company’s retail presence.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "tiann/iDroid",
+            "url": "https://github.com/tiann/iDroid",
+            "intro": "在安卓手机上像装普通 App 一样跑起 iOS 系统，不用刷机也不用 root。",
+            "features": [
+              "普通 App 形式运行，不刷机不 root",
+              "iOS 代码直接在手机芯片上跑，速度接近原生",
+              "支持最高 120 帧的硬件加速画面",
+              "全屏触控、手势、按键和声音都能用"
+            ],
+            "guide": "从官网或发布页下载 APK 装到安卓手机上即可；首次启动会从苹果服务器下载系统固件，需要联网并等待一段时间。项目仍在开发中，功能不完整。",
+            "steps": [
+              "从官网或发布页下载 iDroid 的 APK",
+              "在安卓手机上安装该 APK",
+              "首次打开时联网下载 iOS 固件",
+              "等待启动进入 iOS 主屏幕"
+            ],
+            "install": "",
+            "summary": "在安卓手机上像装普通 App 一样跑起 iOS 系统，不用刷机也不用 root。",
+            "source": "GitHub",
+            "stars": "4761",
+            "language": "C++",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Open an app. You're in iOS.",
+            "is_foreign": true
+          },
+          {
+            "title": "krisgfx9/Wireless-Device-Battery-Monitor",
+            "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+            "intro": "在 Windows 任务栏直接看无线鼠标、耳机、键盘和手柄还剩多少电。",
+            "features": [
+              "任务栏显示无线外设电量",
+              "多数设备不用装厂商软件",
+              "体积约 350KB，占用内存很小",
+              "支持免管理员权限的按用户安装"
+            ],
+            "guide": "从最新发布页下载 BatteryHub-Setup 安装包，普通用户安装无需管理员权限；也可下载便携版直接运行。仅支持 Windows 10/11。",
+            "steps": [
+              "从最新发布页下载 BatteryHub-Setup",
+              "运行安装包完成安装",
+              "在任务栏托盘查看设备电量"
+            ],
+            "install": "",
+            "summary": "在 Windows 任务栏直接看无线鼠标、耳机、键盘和手柄还剩多少电。",
+            "source": "GitHub",
+            "stars": "6987",
+            "language": "C++",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Gloriou…",
+            "is_foreign": true
+          },
+          {
+            "title": "omnivore-app/omnivore",
+            "url": "https://github.com/omnivore-app/omnivore",
+            "intro": "开源的「稍后读」工具，把网页、文章和 PDF 存起来慢慢看并做笔记。",
+            "features": [
+              "高亮、笔记、搜索和分享",
+              "自动记住长文阅读进度",
+              "支持 PDF 和邮件订阅文章",
+              "有浏览器插件和手机 App"
+            ],
+            "guide": "官方云端服务已于 2024 年 11 月停止，现在需要自己搭服务器；README 指向自托管指南，需按该指南部署 Node.js 服务端。",
+            "steps": [
+              "阅读 README 中的自托管服务器指南",
+              "按指南准备并部署服务端",
+              "安装浏览器插件或手机 App 连接自建服务"
+            ],
+            "install": "",
+            "summary": "开源的「稍后读」工具，把网页、文章和 PDF 存起来慢慢看并做笔记。",
+            "source": "GitHub",
+            "stars": "16458",
+            "language": "TypeScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "Omnivore is a complete, open source read-it-later solution for people who like reading.",
+            "is_foreign": true
+          },
+          {
+            "title": "JuliusBrussee/caveman",
+            "url": "https://github.com/JuliusBrussee/caveman",
+            "intro": "让 AI 编程助手少说废话、少读冗余内容，从而降低使用成本。",
+            "features": [
+              "压缩 AI 回答和工具输出，减少花费",
+              "原始内容仍可完整找回",
+              "一个窗口管理多个编程助手",
+              "可直接用已有订阅和密钥"
+            ],
+            "guide": "可下载 Mac 版 Caveman Code 应用使用；README 未给出命令行安装方式，具体配置需参考官方文档。",
+            "steps": [
+              "从官网下载 Caveman Code 的 Mac 版",
+              "安装并打开应用",
+              "接入已有的订阅或 API 密钥"
+            ],
+            "install": "",
+            "summary": "让 AI 编程助手少说废话、少读冗余内容，从而降低使用成本。",
+            "source": "GitHub",
+            "stars": "126048",
+            "language": "Go",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+            "is_foreign": true
+          },
+          {
+            "title": "thedotmack/claude-mem",
+            "url": "https://github.com/thedotmack/claude-mem",
+            "intro": "给 AI 编程助手加上记忆，让它下次接着上次的进度继续干活。",
+            "features": [
+              "自动记录 AI 每次会话做了什么",
+              "用 AI 压缩记录，下次只带关键信息",
+              "支持 Claude Code、Codex、Cursor 等多种助手",
+              "可按需检索过去的记忆细节"
+            ],
+            "guide": "README 有 Quick Start 章节但摘录中未给出具体命令，需按官方文档安装配置；适用于 Claude Code 等编程助手环境。",
+            "steps": [
+              "查看 README 的 Quick Start 章节",
+              "按文档安装并配置 claude-mem",
+              "在支持的编程助手中启用记忆功能"
+            ],
+            "install": "",
+            "summary": "给 AI 编程助手加上记忆，让它下次接着上次的进度继续干活。",
+            "source": "GitHub",
+            "stars": "122501",
+            "language": "TypeScript",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw,…",
+            "is_foreign": true
+          }
+        ],
+        "lead": "让手机、电脑和 AI 助手更省心、更省钱的小工具"
+      }
+    ]
+  }
+}
