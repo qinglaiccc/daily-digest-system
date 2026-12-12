@@ -1,66 +1,6 @@
 {
   "records": [
     {
-      "u": "b6020fc824274aa4127b7f777aebc9fae16bb355",
-      "t": "recursivesiflintv11登huggingface热门榜",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "fedddc22261c7bf3f1f761521cb52a2466af294b",
-      "t": "谷歌推出ai游戏创作工具pillowfort",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "68bf163bbab6a3dcc29fafb492c885a609c90879",
-      "t": "748bdeepseekv41flash单卡运行",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "705fe42cbaad5c5589120e6505542dbc2b035725",
-      "t": "ai关键指标gpu租赁价格未转红",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "3bb5b1b3fe08376a47e797a9172f317d7885b4c5",
-      "t": "meta不排除为museai推出类手机设备",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "16cba563175a3c279585f9b78d69aeeabf607fb4",
-      "t": "minimax发布旗舰模型m4",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "aecb9a781633f26c08efe29b5c05929bf4499f07",
-      "t": "deepseek发布开源ai风险管控文件",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "5a57552c1738c10225d05bb433bfc45ed01624d2",
-      "t": "deepseek开源昇腾生产级推理代码",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "411f615afd4a100768cbc41d7798ed95f8d26fd4",
-      "t": "openaichatgpt周活达12亿",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "42463179f27ce7042e96f2cf7e8e044a6d819892",
-      "t": "国内sota语音模型sparkaudio10实测",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "8f2a2070f8ed8552ec5881ff203b91b16348397a",
-      "t": "2027年ai购物代理仍将稀少",
-      "d": "2026-12-04"
-    },
-    {
-      "u": "e953aed87cbf4a4132aeb020de6b3abffcfac9f7",
-      "t": "沃尔玛shoptolight或影响商品发现",
-      "d": "2026-12-04"
-    },
-    {
       "u": "be8fd9f531956fd1eb172454e9b333f97e19ca49",
       "t": "qwen435ba3babliteratedgguf登热门榜",
       "d": "2026-12-05"
@@ -439,7 +379,57 @@
       "u": "cb881e56de92310cf1c1e098e2b568b15449b0de",
       "t": "metalab在mallofamerica开设体验店",
       "d": "2026-12-11"
+    },
+    {
+      "u": "b981da76d36a5bc0851b4fa0b68f7789120e9698",
+      "t": "openai发布gpt63astra",
+      "d": "2026-12-12"
+    },
+    {
+      "u": "f5ce7f711bc089bb5164d24b836ec49f63817e7a",
+      "t": "ai代理instinct推出自有应用",
+      "d": "2026-12-12"
+    },
+    {
+      "u": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
+      "t": "gpt63astra登hackernews热榜",
+      "d": "2026-12-12"
+    },
+    {
+      "u": "2f6c5d38d7db5fcd1d4c538bc5578abbc61a9dd6",
+      "t": "百度unlimitedsvg登huggingface热门榜",
+      "d": "2026-12-12"
+    },
+    {
+      "u": "6426c15cebffafeb2d9e2e7af9aafe20fde69b8f",
+      "t": "安全决策模型测试gemini领先",
+      "d": "2026-12-12"
+    },
+    {
+      "u": "16df76900f450cd35566d522be069c773560e508",
+      "t": "it早报gpt63astra发布等",
+      "d": "2026-12-12"
+    },
+    {
+      "u": "b3279f3773be3cb92f7e0f376c40296129964860",
+      "t": "早报小米18发布等",
+      "d": "2026-12-12"
+    },
+    {
+      "u": "5aedecdbf845a3d0070cbb3cb1d201893ee62bfe",
+      "t": "杨慧ai下次提速或来自量子计算",
+      "d": "2026-12-12"
+    },
+    {
+      "u": "abc61b5e22dcee3cb5d282e88d18dcdf1bce0dc9",
+      "t": "机器人赛道挤满大模型公司",
+      "d": "2026-12-12"
+    },
+    {
+      "u": "0ac64a8a873da7d8b655d56301766024add80990",
+      "t": "超聚变亮相gitexglobal2026",
+      "d": "2026-12-12"
     }
   ],
-  "updated_at": "2026-12-10T23:55:53.793162+00:00"
+  "updated_at": "2026-12-12T00:01:18.736354+00:00"
 }

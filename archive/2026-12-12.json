@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:01:18.186830+00:00",
+  "dry_run": false,
+  "stats": {
+    "rss_sources": 24,
+    "rss_ok": 24,
+    "rss_failed": 2,
+    "raw_news": 236,
+    "github_queries": 1
+  },
+  "report": {
+    "date": "2026-12-12",
+    "digest": "OpenAI发布GPT-6.3 Astra原生支持音视频；闲鱼禁止境外大模型账号交易；大模型公司争相入局机器人赛道。",
+    "keywords": [
+      "OpenAI",
+      "GPT-6-3-Astra",
+      "闲鱼",
+      "机器人",
+      "大模型"
+    ],
+    "sections": [
+      {
+        "key": "intl_tech",
+        "num": "01",
+        "title": "国际科技新闻",
+        "title_en": "International Tech",
+        "desc": "全球科技产业动态",
+        "items": [
+          {
+            "title": "OpenAI发布GPT-6.3 Astra",
+            "summary": "[[OpenAI]]推出[[GPT-6.3 Astra]]，首次原生理解音视频，速度提升25%，成本降低。",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+            "title_original": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+            "excerpt": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The r…",
+            "is_foreign": true
+          },
+          {
+            "title": "AI代理Instinct推出自有应用",
+            "summary": "AI代理[[Instinct]]在WhatsApp移除前推出自有应用，Twin等初创公司同样被移出。",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+            "title_original": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+            "excerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+            "is_foreign": true
+          },
+          {
+            "title": "GPT-6.3 Astra登Hacker News热榜",
+            "summary": "[[GPT-6.3 Astra]]发布帖登[[Hacker News]]高分榜，获917点、518条评论。",
+            "source": "Hacker News 高分",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "title_original": "GPT-6.3 Astra",
+            "excerpt": "https://x.com/ArtificialAnlys/status/2131467792155312418 \n \n Comments URL: https://news.ycombinator.com/item?id=50857431 \n Points: 917 \n # Comments: 518",
+            "is_foreign": true
+          },
+          {
+            "title": "百度Unlimited-SVG登HuggingFace热门榜",
+            "summary": "[[百度]]的[[Unlimited-SVG]]登上[[HuggingFace]]热门模型榜，trendingScore 594，下载36815次。",
+            "source": "HuggingFace 模型",
+            "url": "https://huggingface.co/baidu/Unlimited-SVG",
+            "title_original": "baidu/Unlimited-SVG 登上 HuggingFace 热门模型榜",
+            "excerpt": "（HuggingFace 热门模型，trendingScore 594）类型 image-text-to-text。likes 3161，下载 36815。标签：transformers、safetensors、deepseek_vl_v2、feature-extraction、baidu、vision-language。",
+            "is_foreign": true
+          },
+          {
+            "title": "安全决策模型测试：Gemini领先",
+            "summary": "[[Latent Space]]测试[[Gemini]]、Jev与Clef拦截劫持工具调用，Gemini领先，Jev易漏判，Clef成本翻倍。",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/decision-models-security/",
+            "title_original": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+            "excerpt": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+            "is_foreign": true
+          }
+        ]
+      },
+      {
+        "key": "cn_tech",
+        "num": "02",
+        "title": "国内科技新闻",
+        "title_en": "China Tech",
+        "desc": "中国科技产业动态",
+        "items": [
+          {
+            "title": "IT早报：GPT-6.3 Astra发布等",
+            "summary": "[[OpenAI]]发布[[GPT-6.3 Astra]]，速度提升25%；[[闲鱼]]禁止境外大模型账号与API中转交易。",
+            "source": "IT之家",
+            "url": "https://www.ithome.com/1/040/798.htm",
+            "title_original": "IT早报 1212：OpenAI 发布 GPT-6.3Astra；闲鱼禁止境外大模型账号与 API 中转交易；《GTA6》获 TGA2026 年度游戏...",
+            "excerpt": "“IT早报”时间，大家好，现在是 2026 年 12 月 12 日星期六，今天的重要科技资讯有： 1. OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解 OpenAI 发布新一代旗舰大模型 GPT-6.3 Astra，在编码、视觉设计与专业工作能力上取得突破，多项基准测试领先竞品且成本大幅降低，首次原生支持运动与声音感知，并同步推出持久化模式。>> 查看详情 2. 闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易 闲鱼发布 AI 商品治理公告明确禁止境外大模型账号买卖、API 密钥交易、AI 越狱工具、深度伪造工具等六类违规商品，违规将面临删帖…",
+            "is_foreign": false
+          },
+          {
+            "title": "早报：小米18发布等",
+            "summary": "[[小米]]18标准版发布，双2亿影像，电池大于Pro；[[Kimi]]被曝将推首款Flash模型，可在国产芯片推理。",
+            "source": "爱范儿",
+            "url": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
+            "title_original": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
+            "excerpt": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书\n· 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大\n· Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+            "is_foreign": false
+          },
+          {
+            "title": "杨慧：AI下次提速或来自量子计算",
+            "summary": "[[极客公园]]报道，[[杨慧]]认为AI下一次提速可能来自量子计算，机器人决策复杂度指数增长。",
+            "source": "极客公园",
+            "url": "http://www.geekpark.net/news/375287",
+            "title_original": "杨慧：AI 的下一次提速，可能来自量子计算",
+            "excerpt": "作者｜汤一涛 \n 编辑｜靖宇 \n \n 过去一年，大模型正在给机器人装上「大脑」。谷歌 DeepMind 今年 7 月发布的 Gemini Robotics 2，已经能控制人形机器人的五指灵巧手打结、封密封袋；Physical Intelligence 在 4 月发布的 π0.7，能在没见过的环境里听懂指令、完成多步骤任务。机器人开始从只会重复单一任务，向应对陌生场景迈进。 \n 但机器人越能干、任务越长，它面对的选择也在指数级增长。 \n 机器人把一个东西从左手递到右手，背后就是一棵不断分叉的决策树；一个能从头到尾完成复杂项目的 AI，需要做的决策更是浩如烟海。与此同时，能让模型变聪明的高质量新信息越来越难得，算力却越来越贵。 \n 数…",
+            "is_foreign": false
+          },
+          {
+            "title": "机器人赛道挤满大模型公司",
+            "summary": "[[DeepSeek]]、[[Kimi]]、[[阶跃星辰]]、[[MiniMax]]争相入局机器人赛道。",
+            "source": "钛媒体",
+            "url": "https://www.tmtpost.com/8237183.html",
+            "title_original": "机器人赛道，突然挤满了大模型公司",
+            "excerpt": "DeepSeek、Kimi、阶跃星辰、MiniMax争相入局。",
+            "is_foreign": false
+          },
+          {
+            "title": "超聚变亮相GITEX Global 2026",
+            "summary": "[[超聚变]]亮相[[GITEX Global 2026]]，携手区域伙伴推进本地化生产，服务全球企业。",
+            "source": "量子位",
+            "url": "https://www.qbitai.com/2026/12/516501.html",
+            "title_original": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+            "excerpt": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+            "is_foreign": false
+          }
+        ]
+      },
+      {
+        "key": "intl_consumer",
+        "num": "03",
+        "title": "国际新消费新闻",
+        "title_en": "International Consumer",
+        "desc": "全球零售与消费品牌",
+        "items": []
+      },
+      {
+        "key": "cn_consumer",
+        "num": "04",
+        "title": "国内新消费新闻",
+        "title_en": "China Consumer",
+        "desc": "中国零售与新消费品牌",
+        "items": []
+      },
+      {
+        "key": "github",
+        "num": "05",
+        "title": "GitHub 热门效率与 AI 工具",
+        "title_en": "GitHub Trending Tools",
+        "desc": "过去 24 小时活跃的开源项目",
+        "items": [
+          {
+            "title": "51bodila/all-uncensored-ai",
+            "url": "https://github.com/51bodila/all-uncensored-ai",
+            "intro": "在自己电脑或手机上跑一个不拒绝回答、不联网的 AI 助手。",
+            "features": [
+              "自动检测显卡内存，挑最适合你设备的模型",
+              "一条命令装好模型并调好长对话记忆",
+              "内置 20 道测试题，看它是否真的不拒绝",
+              "全程离线，不用注册账号也不上传聊天"
+            ],
+            "guide": "需要先装好 Ollama（工具会自动帮你装），然后在电脑上运行一条命令即可；手机会给出模型文件和 4 步手动操作说明。",
+            "steps": [
+              "确认电脑有足够显存和磁盘空间",
+              "运行 uai 命令，自动检测设备并安装 Ollama",
+              "等待它挑选并下载最适合的模型",
+              "用 uai test 跑 20 道题验证效果"
+            ],
+            "install": "uai",
+            "summary": "在自己电脑或手机上跑一个不拒绝回答、不联网的 AI 助手。",
+            "source": "GitHub",
+            "stars": "4940",
+            "language": "Python",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+            "is_foreign": true
+          },
+          {
+            "title": "INK-Q/agy-fast",
+            "url": "https://github.com/INK-Q/agy-fast",
+            "intro": "给 Google Antigravity 编程助手提速省钱的插件，减少等待和额度消耗。",
+            "features": [
+              "把多次搜索和改文件合并成一次批量操作",
+              "减少约三成对话轮次和 token 额度消耗",
+              "上传流量最多减少约四成",
+              "不改动原软件界面和代码对比功能"
+            ],
+            "guide": "需要先装 Node.js 20 或更高版本，无需 npm install，按 README 的一条命令安装插件后重启 Antigravity 即可。",
+            "steps": [
+              "安装 Node.js 20 或更高版本",
+              "执行 README 中的一键安装命令",
+              "重启 Google Antigravity 使插件生效"
+            ],
+            "install": "",
+            "summary": "给 Google Antigravity 编程助手提速省钱的插件，减少等待和额度消耗。",
+            "source": "GitHub",
+            "stars": "5440",
+            "language": "TypeScript",
+            "is_new": true,
+            "title_original": "",
+            "excerpt": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+            "is_foreign": true
+          },
+          {
+            "title": "Wox-launcher/Wox",
+            "url": "https://github.com/Wox-launcher/Wox",
+            "intro": "跨平台的桌面快速启动器，敲键盘就能找应用、搜文件、执行操作。",
+            "features": [
+              "一个输入框里打开应用、查找文件",
+              "键盘优先，不用鼠标切换窗口",
+              "支持用 Node.js、Python 写插件扩展功能",
+              "常驻后台约 150 MB 内存，比较轻量"
+            ],
+            "guide": "Windows、macOS、Linux 都能用，README 提供一行脚本安装命令，也可以去官网下载安装包；装好后常驻后台，按快捷键呼出。",
+            "steps": [
+              "Windows 用 PowerShell 执行 README 中的 irm 安装脚本",
+              "macOS 用 curl 执行 README 中的安装脚本",
+              "Linux 按 README 选择对应安装方式",
+              "装好后设置呼出快捷键即可使用"
+            ],
+            "install": "irm https://raw.githubusercontent.com/Wox-launcher/Wox/master/scripts/install/windows.ps1 | iex",
+            "summary": "跨平台的桌面快速启动器，敲键盘就能找应用、搜文件、执行操作。",
+            "source": "GitHub",
+            "stars": "27787",
+            "language": "Go",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "A cross-platform launcher that simply works",
+            "is_foreign": true
+          },
+          {
+            "title": "debpalash/VoiceStudio",
+            "url": "https://github.com/debpalash/VoiceStudio",
+            "intro": "在自己设备上运行的 AI 语音工作室，能克隆声音、配音、转录和做有声书。",
+            "features": [
+              "用一段录音克隆出相似的声音说话",
+              "给视频翻译并配上时间对齐的配音",
+              "用文字描述生成想要的声音",
+              "支持听写、转录和批量生成有声书"
+            ],
+            "guide": "需要本地运行，可从官网下载或按文档安装；模型按需下载，支持笔记本、台式机、服务器和手机等多种设备。",
+            "steps": [
+              "访问官网或文档查看安装方式",
+              "下载并安装 VoiceStudio",
+              "按需下载要用的语音模型",
+              "在界面里选择功能开始使用"
+            ],
+            "install": "",
+            "summary": "在自己设备上运行的 AI 语音工作室，能克隆声音、配音、转录和做有声书。",
+            "source": "GitHub",
+            "stars": "126083",
+            "language": "Python",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+            "is_foreign": true
+          },
+          {
+            "title": "pbakaus/impeccable",
+            "url": "https://github.com/pbakaus/impeccable",
+            "intro": "给 AI 编程助手装一套设计词汇，让它做出的页面不那么千篇一律。",
+            "features": [
+              "用 polish、bolder 等词指挥 AI 调整设计",
+              "用 critique 和 audit 检查成品质量",
+              "在页面发布前识别 AI 生成的套路感",
+              "支持 Claude Code、Codex 等多种编程工具"
+            ],
+            "guide": "需要先有 Node.js 环境，在项目根目录运行安装命令，然后重载编程工具并在助手里执行初始化命令，无需注册账号。",
+            "steps": [
+              "在项目根目录运行 npx impeccable install",
+              "重载你的 AI 编程工具",
+              "在助手里执行 /impeccable init"
+            ],
+            "install": "npx impeccable install",
+            "summary": "给 AI 编程助手装一套设计词汇，让它做出的页面不那么千篇一律。",
+            "source": "GitHub",
+            "stars": "125447",
+            "language": "Rust",
+            "is_new": false,
+            "title_original": "",
+            "excerpt": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+            "is_foreign": true
+          }
+        ],
+        "lead": "让 AI 更听话、更省钱、更私密，顺便把桌面效率拉满。"
+      }
+    ]
+  }
+}
